@@ -593,6 +593,8 @@ Illustrative coordination patterns expose different identity, authority, state-c
 - <u>Agon</u>†: **"Agon: An Autonomous Large-Scale Omnidisciplinary Research System Built on Prompt Economy"**. *Sun et al.* arXiv 2026. [[Paper](https://arxiv.org/abs/2606.24177)] [[Code](https://github.com/AutoResearch-Factory/Agon)]
 - <u>AgonAlpha</u>†: **"AgonAlpha: Autonomous Alpha Discovery via Prompt Economy and Scalable Agentic Search"**. *Ye et al.* arXiv 2026. [[Paper](https://arxiv.org/abs/2608.11250)] [[Code](https://github.com/AutoResearch-Factory/AgonAlpha)]
 - <u>NeuroMAS</u>: **"NeuroMAS: Multi-Agent Systems as Neural Networks with Joint Reinforcement Learning"**. *Lu et al.* STAI-X 2026 (Paper Award Honorable Mention). [[Paper](https://arxiv.org/abs/2605.16757)] [[Code](https://github.com/haoranlustat/NeuroMAS)]
+- <u>AutoNumerics</u>†: **"AutoNumerics: An Autonomous, PDE-Agnostic Multi-Agent Pipeline for Scientific Computing"**. *Du et al.* arXiv 2026. [[Paper](https://arxiv.org/abs/2602.17607)] [[Code](https://github.com/Daviddjddu/Autonumerics)]
+- <u>OptimAI</u>†: **"OptimAI: Optimization from Natural Language Using LLM-Powered AI Agents"**. *Thind et al.* arXiv 2025. [[Paper](https://arxiv.org/abs/2504.16918)]
 
 #### Compute Economics
 
