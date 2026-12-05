@@ -462,6 +462,7 @@ The hardest harness problems appear where execution, context, state, permissions
 - <u>ToolEmu</u>†: **"Identifying the Risks of LM Agents with an LM-Emulated Sandbox"**. *Ruan et al.* arXiv 2023. [[Paper](https://arxiv.org/abs/2309.15817)]
 - <u>Ignore Previous Prompt</u>: **"Ignore Previous Prompt: Attack Techniques For Language Models"**. *Perez & Ribeiro.* NeurIPS ML Safety Workshop 2022. [[Paper](https://arxiv.org/abs/2211.09527)]
 - <u>AgentFlow</u>†: **"Synthesizing Multi-Agent Harnesses for Vulnerability Discovery"**. *Liu et al.* arXiv 2026. [[Paper](https://arxiv.org/abs/2604.20801)]
+- <u>LEASH</u>†: **"LEASH: Stay Safe in Agentic Robotics"**. *Zhu et al.* arXiv 2026. [[Paper](https://arxiv.org/abs/2611.14115)]
 
 #### Evaluation & Benchmarking
 

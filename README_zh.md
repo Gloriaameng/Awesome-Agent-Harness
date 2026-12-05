@@ -462,6 +462,7 @@ README 沿用论文的论证顺序，而不是把项目堆成一份与综述脱�
 - <u>ToolEmu</u>†: **"Identifying the Risks of LM Agents with an LM-Emulated Sandbox"**. *Ruan et al.* arXiv 2023. [[论文](https://arxiv.org/abs/2309.15817)]
 - <u>Ignore Previous Prompt</u>: **"Ignore Previous Prompt: Attack Techniques For Language Models"**. *Perez & Ribeiro.* NeurIPS ML Safety Workshop 2022. [[论文](https://arxiv.org/abs/2211.09527)]
 - <u>AgentFlow</u>†: **"Synthesizing Multi-Agent Harnesses for Vulnerability Discovery"**. *Liu et al.* arXiv 2026. [[论文](https://arxiv.org/abs/2604.20801)]
+- <u>LEASH</u>†: **"LEASH: Stay Safe in Agentic Robotics"**. *Zhu et al.* arXiv 2026. [[论文](https://arxiv.org/abs/2611.14115)]
 
 #### 评测与基准测试
 
