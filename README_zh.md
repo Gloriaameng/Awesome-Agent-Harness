@@ -244,6 +244,7 @@ README 沿用论文的论证顺序，而不是把项目堆成一份与综述脱�
 - **[CUGA](https://github.com/cuga-project/cuga-agent)** — IBM Research 基于 LangGraph 构建的开源通用智能体 harness，在可配置策略（意图防护、流程指引、工具审批）下执行 API（OpenAPI、MCP、LangChain 工具）、Web 及混合任务，并支持技能、A2A 子智能体和 ACP。[论文](https://arxiv.org/abs/2510.23856)
 - **[oh-my-agent](https://github.com/first-fluke/oh-my-agent)** — 叠加在现有编程智能体之上的开源 harness，可安装到 Claude Code、Codex CLI、Cursor 等 14 种运行时，将统一的 `.agents/skills/` 目录中的技能共享给支持的运行时，并提供可选的 Stop 钩子，在智能体结束前运行项目的类型检查、测试或代码检查脚本。
 - **[Reliant](https://github.com/reliant-labs/reliant)** — 源码可得（BSL 1.1）的运行型 harness：工作流是随代码库版本化的 YAML 图，由智能体、shell、审批与外部集成步骤以及带条件的边组成；运行可由对话、定时任务或 GitHub、Slack、Gmail、Twilio 事件触发，并在用户自己的电脑或会话之间持续运行的云端机器上执行。[工作流文档](https://docs.reliantlabs.io/workflows/overview)
+- **[Bello](https://github.com/Makson179/Bello)** — 命令行编码 harness，编码者、运行时监督者、完成度审查者与对抗者角色可分别独立配置，并可选在本地精简工具输出。[README](https://github.com/Makson179/Bello/blob/51f309e65d6c75b6ab382379214f7719cf5b5120/README.md)（固定于 51f309e，访问于 2026-11-30）
 
 #### 办公与个人智能体 Harness
 
@@ -265,6 +266,7 @@ README 沿用论文的论证顺序，而不是把项目堆成一份与综述脱�
 - **[Claude Tag](https://www.anthropic.com/news/introducing-claude-tag)** — 从 Claude Code 与 Cowork 的设计思路演化而来的共享、持久化办公交互产品；在独立运行时边界公开前，暂作为该技术路线的产品形态收录。
 - **[Claude Managed Agents](https://www.anthropic.com/news/finance-agents)** — 提供长时会话、逐工具权限、凭据保管库与审计日志；作为 Claude 运行时技术路线在办公场景的部署案例收录。
 - **[nanoMuse](https://github.com/nano-muse/nanoMuse)** — 跨手机和桌面的新开源个人智能体，提供定时目标、可编辑记忆与风险门控；系统部分基于 DeepSeek Harness 和 OpenMinis。[论文](https://arxiv.org/abs/2610.08699)
+- **[Nova Personal Agent](https://github.com/deepnovacore/NovaPersonalAgent)** — 个人智能体运行时，具备持久化任务、执行器委派、基于证据的完成校验和显式的用户接管。[任务](https://github.com/deepnovacore/NovaPersonalAgent/blob/944644c790a96902ad20b15a622b82a4e9e0faa9/docs/zh-CN/tasks.md) · [安全](https://github.com/deepnovacore/NovaPersonalAgent/blob/944644c790a96902ad20b15a622b82a4e9e0faa9/docs/zh-CN/security.md)（固定于 944644c，访问于 2026-12-03）
 - **[Qwen Book](https://www.alibabacloud.com/blog/603599)** — 早期采用“操作系统即 harness”思路的办公设备，将模型、操作系统、应用、云端服务、上下文、记忆、执行与治理组合在一起；目前组件级公开证据仍然有限。
 
 #### 扩展目录
@@ -285,6 +287,8 @@ README 沿用论文的论证顺序，而不是把项目堆成一份与综述脱�
 - **[YYLO](https://github.com/yylo-dev/yylo)** — 通过插件、证据记录与纵向工作流编排编程智能体的 CLI。
 - **[Orbi](https://github.com/orbi-build/orbi)** — 面向 GitHub 的 Issue 到 PR 交付 harness（[官网](https://orbi.build/zh/)）：以 GitHub Issues 管理任务，在隔离 worktree 中实现，由独立 AI 会话评审并修复，经合并门禁处理交付。
 - **[Gemini CLI](https://github.com/google-gemini/gemini-cli)** — Google 较早开源的终端智能体。其面向普通用户的服务已于 2026 年 6 月迁移到 Antigravity CLI，原仓库仍可作为架构历史资料。[迁移公告](https://github.com/google-gemini/gemini-cli/discussions/27274)
+- **[Mercury CLI](https://github.com/Whq02/MercuryCLI)** — 开源（Apache-2.0）终端编程智能体，内置 DAP 调试器（打包 Python 与 JavaScript 适配器）以及覆盖 57 种语言的语法树检索与改写，支持云端或本地模型。 [调试器文档](https://github.com/Whq02/MercuryCLI/blob/3fea691a4da1c725375b2d65063a0858d6372b23/docs/DEBUGGER.md) · [结构化模式文档](https://github.com/Whq02/MercuryCLI/blob/3fea691a4da1c725375b2d65063a0858d6372b23/docs/STRUCTURAL-PATTERNS.md)（固定于 3fea691，v1.1.4，访问于 2026-12-06）
+- **[AgentForge](https://github.com/MohitGoyal09/AgentForge)** — Python 终端编程智能体 harness，将工具审批、生命周期钩子、MCP 集成和会话检查点分为独立模块。[v0.1.4 架构文档](https://github.com/MohitGoyal09/AgentForge/blob/19ac59ab0fc8b2fb0a25a2849ea72add2e21f76f/docs/architecture.md)（访问日期：2026-12-09）。
 
 #### 长时运行与领域型 Harness
 
@@ -315,6 +319,8 @@ README 沿用论文的论证顺序，而不是把项目堆成一份与综述脱�
 - **[Agent Role Contracts](https://github.com/suirindo/agent-role-contracts)** — 对声明的角色权限、任务范围、审查角色分离、交接及失效的任务/动作绑定进行离线预检；PASS 仅表示声明一致，不代表身份或证据真实性验证、运行时权限强制执行或执行授权。[v1.0.0 集成边界](https://github.com/suirindo/agent-role-contracts/blob/9f6771056c47de971202360952af6d41941f7625/docs/INTEGRATION.md)（访问日期：2026-10-31）。
 - **[deja-vu](https://github.com/vshulcz/deja-vu)** — 面向 43 种编程智能体原生本地会话存储的跨框架会话检索、上下文压缩恢复与提交阶段轨迹审计工具，通过 CLI、TUI、MCP 与生命周期钩子运行，内置正则凭据脱敏且无需调用 LLM；采用本地词法 BM25 检索，因此无共享词项的纯同义改写查询超出其词法检索范围。[v0.24.0 评测基准](https://github.com/vshulcz/deja-vu/blob/910d490f6b1909fa7a469c3adf95c0ec5d5187c5/docs/guide/benchmarks.html)与[格式注册表](https://github.com/vshulcz/deja-vu/blob/910d490f6b1909fa7a469c3adf95c0ec5d5187c5/docs/registry/registry.json)（访问日期：2026-11-06）。
 - **[harness-patterns](https://github.com/Towow-ai/harness-patterns)** — 十套可直接复制使用的 Claude Code 配置，各附中文说明，一套对应一种 harness 模式，其中包括独立验收、删除护栏和有上限的重试策略；这些是配置模式，适用边界取决于具体环境与设置。[重试闸门的适用边界](https://github.com/Towow-ai/harness-patterns/blob/277ae4e5df9b88f8e8086a92349d88b509785935/08-retry-gate/README.md)（访问日期：2026-11-17）。
+- **[bulkhead](https://github.com/dooly6276/claude-bulkhead)** — 工具调用前置钩子，通过确定性的命令与进程归属检查，减少受支持的本地编程智能体会话之间的相互干扰，涵盖进程终止、端口占用和工作树变更。保护范围取决于宿主集成情况和可观测的进程状态；当相关状态不可获取时，部分检查会放行命令（fail open）。不调用 LLM、不联网，无第三方软件包依赖。[v0.3.4 守护规则说明](https://github.com/dooly6276/claude-bulkhead/blob/eb2af3f8b0ffabe71da36076d8e684a8c9872fd3/docs/guards/kill-guard.md)与[支持的智能体](https://github.com/dooly6276/claude-bulkhead/blob/eb2af3f8b0ffabe71da36076d8e684a8c9872fd3/docs/other-agents.md)（访问于 2026-11-12）。
+- **[House Party Protocol](https://github.com/rusharlabs/house-party-protocol)** — 面向编程智能体宿主的本地协调与证据工具，提供依赖波次规划、基于声明身份的审查闸门，以及与产物绑定的执行与审批记录。各项检查由宿主或操作者调用。[v2.13.2 波次规划实现](https://github.com/rusharlabs/house-party-protocol/blob/bc18e1b6fef6ed6753e0dc844a07954db0d631ae/hpp/workgraph.py)、[证据记录实现](https://github.com/rusharlabs/house-party-protocol/blob/bc18e1b6fef6ed6753e0dc844a07954db0d631ae/hpp/evidence.py)与[审批证明实现](https://github.com/rusharlabs/house-party-protocol/blob/bc18e1b6fef6ed6753e0dc844a07954db0d631ae/hpp/attest.py)（访问日期：2026-11-24）。
 
 #### 评测基础设施
 
