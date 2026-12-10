@@ -245,6 +245,7 @@ README 沿用论文的论证顺序，而不是把项目堆成一份与综述脱�
 - **[oh-my-agent](https://github.com/first-fluke/oh-my-agent)** — 叠加在现有编程智能体之上的开源 harness，可安装到 Claude Code、Codex CLI、Cursor 等 14 种运行时，将统一的 `.agents/skills/` 目录中的技能共享给支持的运行时，并提供可选的 Stop 钩子，在智能体结束前运行项目的类型检查、测试或代码检查脚本。
 - **[Reliant](https://github.com/reliant-labs/reliant)** — 源码可得（BSL 1.1）的运行型 harness：工作流是随代码库版本化的 YAML 图，由智能体、shell、审批与外部集成步骤以及带条件的边组成；运行可由对话、定时任务或 GitHub、Slack、Gmail、Twilio 事件触发，并在用户自己的电脑或会话之间持续运行的云端机器上执行。[工作流文档](https://docs.reliantlabs.io/workflows/overview)
 - **[Bello](https://github.com/Makson179/Bello)** — 命令行编码 harness，编码者、运行时监督者、完成度审查者与对抗者角色可分别独立配置，并可选在本地精简工具输出。[README](https://github.com/Makson179/Bello/blob/51f309e65d6c75b6ab382379214f7719cf5b5120/README.md)（固定于 51f309e，访问于 2026-11-30）
+- **[Atlas ADE](https://github.com/The-Anthropocene/ade)** — 叠加在现有编程智能体之上的元 harness（完整支持：Claude Code、Codex；部分支持：OpenCode、Pi、Grok Build；实验性：Antigravity CLI），将每次变更送入嵌套的脚本化循环（独立工作区、构建、独立审查会话、基于代码图选择的测试、合入），以声明式路由表处理每一次停顿，并在 git 中保留持久但不防篡改的记录分支；其防护会拒绝指定类别的错误，硬性约束取决于宿主环境的配置。[架构文档](https://github.com/The-Anthropocene/ade/blob/73d6c8ae36455e5265c7414cb68dabd9a8c09269/ARCHITECTURE.md) · [路由表](https://github.com/The-Anthropocene/ade/blob/73d6c8ae36455e5265c7414cb68dabd9a8c09269/ade/route.toml)（v1.2.0，固定于 73d6c8a，访问日期 2026-12-09）
 
 #### 办公与个人智能体 Harness
 
