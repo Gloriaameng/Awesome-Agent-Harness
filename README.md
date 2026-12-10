@@ -393,6 +393,7 @@ Environment drift, task ambiguity and harness coupling can complicate attributio
 - **[Harbor](https://github.com/harbor-framework/harbor)** — Runs interchangeable agents and models in containerized datasets with traces and parallel rollouts.
 - **[HAL](https://arxiv.org/abs/2510.11977)** — Supplies unified execution and leaderboard infrastructure for agent evaluation.
 - **[booking-truth](https://github.com/B0yko/booking-truth)** — Tests appointment agents against sandbox calendar and CRM state, with separate post-commit and non-committed timeout faults for evaluating retry guards; live-service adapters remain unverified.
+- **[SurfaceLoom](https://github.com/LeonEvo1103/surfaceloom)** — Lets agents trigger registered test Cases over `stdio` or loopback MCP (`@surfaceloom/*` on npm) and read reports without holding verdict authority, checking tool approvals in a controlled browser fixture over Playwright against a closed tool-call ledger and independent resource probe (with macOS Accessibility fixture proof; Windows TypeScript-to-UIA live proof remains pending). [README](https://github.com/LeonEvo1103/surfaceloom/blob/899b4cfb239622ce4c8afca43790a4885e0eda3b/README.md) · [Capabilities](https://github.com/LeonEvo1103/surfaceloom/blob/899b4cfb239622ce4c8afca43790a4885e0eda3b/docs/framework/capabilities.md) (v0.2.0-alpha.1, pinned at 899b4cf, accessed 2026-12-11)
 
 ### Task environments
 
