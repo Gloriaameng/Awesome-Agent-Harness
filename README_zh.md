@@ -662,6 +662,7 @@ Meta-Harness通过候选harness代码、任务评测、执行轨迹与累积历�
 - <u>Harness Engineering (OpenAI)</u>: **"Harness engineering: leveraging Codex in an agent-first world"**. *Lopopolo.* OpenAI 博客，2026 年 2 月。[[博客](https://openai.com/index/harness-engineering/)]
 - <u>Self-Driving Codebases</u>: **"Towards self-driving codebases"**. *Lin.* Cursor 博客，2026 年 2 月。[[博客](https://cursor.com/blog/self-driving-codebases)]
 - <u>METR SWE-bench Analysis</u>: **"Many SWE-bench-Passing PRs Would Not Be Merged into Main"**. *Whitfill et al.* METR Notes，2026 年 3 月。[[报告](https://metr.org/notes/2026-03-10-many-swe-bench-passing-prs-would-not-be-merged-into-main/)]
+- <u>自有仓库试用评分</u>: **"Best AI agent for coding: test them on your own repo"**. *Orbi.* Orbi 博客，2026 年 11 月。[[文章](https://orbi.build/blog/best-ai-agent-for-coding/?ref=dir-awesome-agent-harness)]
 - <u>Harness-Aware Training</u>†: **"Training Agents to Evolve with Their Harness: TaoLive Digital Avatar Agent Technical Report"**. *TaoLive AIGC LLM Team.* arXiv，2026 年 8 月。[[论文](https://arxiv.org/abs/2608.15763)]
 - <u>Agents SDK Evolution</u>: **"The Next Evolution of the Agents SDK"**. *OpenAI.* 2026 年 4 月。[[文章](https://openai.com/index/the-next-evolution-of-the-agents-sdk/)]
 - <u>Copilot Harness Architecture</u>: **"Agent Harnesses: The Secret Sauce Behind GitHub Copilot in VS Code"**. *Visual Studio Code Team.* 2026 年 5 月。[[文章](https://code.visualstudio.com/blogs/2026/05/15/agent-harnesses-github-copilot-vscode/)]

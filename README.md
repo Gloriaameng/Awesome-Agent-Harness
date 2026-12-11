@@ -661,6 +661,7 @@ The reported Meta-Harness optimization loop uses candidate harness code, task ev
 - <u>Harness Engineering (OpenAI)</u>: **"Harness engineering: leveraging Codex in an agent-first world"**. *Lopopolo.* OpenAI Blog, Feb 2026. [[Blog](https://openai.com/index/harness-engineering/)]
 - <u>Self-Driving Codebases</u>: **"Towards self-driving codebases"**. *Lin.* Cursor Blog, Feb 2026. [[Blog](https://cursor.com/blog/self-driving-codebases)]
 - <u>METR SWE-bench Analysis</u>: **"Many SWE-bench-Passing PRs Would Not Be Merged into Main"**. *Whitfill et al.* METR Notes, Mar 2026. [[Report](https://metr.org/notes/2026-03-10-many-swe-bench-passing-prs-would-not-be-merged-into-main/)]
+- <u>Own-Repo Trial Scoring</u>: **"Best AI agent for coding: test them on your own repo"**. *Orbi.* Orbi blog, Nov 2026. [[Article](https://orbi.build/blog/best-ai-agent-for-coding/?ref=dir-awesome-agent-harness)]
 
 - <u>Harness-Aware Training</u>†: **"Training Agents to Evolve with Their Harness: TaoLive Digital Avatar Agent Technical Report"**. *TaoLive AIGC LLM Team.* arXiv, August 2026. [[Paper](https://arxiv.org/abs/2608.15763)]
 - <u>Agents SDK Evolution</u>: **"The Next Evolution of the Agents SDK"**. *OpenAI.* April 2026. [[Article](https://openai.com/index/the-next-evolution-of-the-agents-sdk/)]
