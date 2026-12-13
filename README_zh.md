@@ -470,6 +470,7 @@ README 沿用论文的论证顺序，而不是把项目堆成一份与综述脱�
 - <u>ToolEmu</u>†: **"Identifying the Risks of LM Agents with an LM-Emulated Sandbox"**. *Ruan et al.* arXiv 2023. [[论文](https://arxiv.org/abs/2309.15817)]
 - <u>Ignore Previous Prompt</u>: **"Ignore Previous Prompt: Attack Techniques For Language Models"**. *Perez & Ribeiro.* NeurIPS ML Safety Workshop 2022. [[论文](https://arxiv.org/abs/2211.09527)]
 - <u>AgentFlow</u>†: **"Synthesizing Multi-Agent Harnesses for Vulnerability Discovery"**. *Liu et al.* arXiv 2026. [[论文](https://arxiv.org/abs/2604.20801)]
+- <u>IntentCap</u>: **"LLM Agent Capabilities Should Follow Task Intent and Context Source"**. *Zheng et al.* AgenticOS @ SOSP 2026. [[论文](https://arxiv.org/abs/2609.14631)]
 
 #### 评测与基准测试
 
@@ -614,6 +615,7 @@ README 沿用论文的论证顺序，而不是把项目堆成一份与综述脱�
 - <u>Repo2Run</u>†: **"Repo2Run: Automated Building Executable Environment for Code Repository at Scale"**. *Hu et al.* arXiv 2025. [[论文](https://arxiv.org/abs/2502.13681)]
 - <u>Policy-First</u>†: **"Guardrails as Infrastructure: Policy-First Control for Tool-Orchestrated Workflows"**. *Sigdel & Baral.* arXiv 2026. [[论文](https://arxiv.org/abs/2603.18059)]
 - <u>Strong-Weak Collaboration</u>: **"An Empirical Study on Strong-Weak Model Collaboration for Repo-level Code Generation"**. *Gandhi et al.* EMNLP 2025. [[论文](https://aclanthology.org/2025.emnlp-main.1043/)] [[代码](https://github.com/shubhamrgandhi/codegen-strong-weak-collab)]
+- <u>AgentPProf</u>: **"AgentPProf: Semantic Profiler for AI Agents"**. *Zheng et al.* AgenticOS @ SOSP 2026 (Best Paper Award). [[论文](https://arxiv.org/abs/2609.20301)] [[代码](https://github.com/eunomia-bpf/agentsight)]
 
 ---
 

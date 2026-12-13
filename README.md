@@ -470,6 +470,7 @@ The hardest harness problems appear where execution, context, state, permissions
 - <u>ToolEmu</u>†: **"Identifying the Risks of LM Agents with an LM-Emulated Sandbox"**. *Ruan et al.* arXiv 2023. [[Paper](https://arxiv.org/abs/2309.15817)]
 - <u>Ignore Previous Prompt</u>: **"Ignore Previous Prompt: Attack Techniques For Language Models"**. *Perez & Ribeiro.* NeurIPS ML Safety Workshop 2022. [[Paper](https://arxiv.org/abs/2211.09527)]
 - <u>AgentFlow</u>†: **"Synthesizing Multi-Agent Harnesses for Vulnerability Discovery"**. *Liu et al.* arXiv 2026. [[Paper](https://arxiv.org/abs/2604.20801)]
+- <u>IntentCap</u>: **"LLM Agent Capabilities Should Follow Task Intent and Context Source"**. *Zheng et al.* AgenticOS @ SOSP 2026. [[Paper](https://arxiv.org/abs/2609.14631)]
 
 #### Evaluation & Benchmarking
 
@@ -613,6 +614,7 @@ Illustrative coordination patterns expose different identity, authority, state-c
 - <u>Repo2Run</u>†: **"Repo2Run: Automated Building Executable Environment for Code Repository at Scale"**. *Hu et al.* arXiv 2025. [[Paper](https://arxiv.org/abs/2502.13681)]
 - <u>Policy-First</u>†: **"Guardrails as Infrastructure: Policy-First Control for Tool-Orchestrated Workflows"**. *Sigdel & Baral.* arXiv 2026. [[Paper](https://arxiv.org/abs/2603.18059)]
 - <u>Strong-Weak Collaboration</u>: **"An Empirical Study on Strong-Weak Model Collaboration for Repo-level Code Generation"**. *Gandhi et al.* EMNLP 2025. [[Paper](https://aclanthology.org/2025.emnlp-main.1043/)] [[Code](https://github.com/shubhamrgandhi/codegen-strong-weak-collab)]
+- <u>AgentPProf</u>: **"AgentPProf: Semantic Profiler for AI Agents"**. *Zheng et al.* AgenticOS @ SOSP 2026 (Best Paper Award). [[Paper](https://arxiv.org/abs/2609.20301)] [[Code](https://github.com/eunomia-bpf/agentsight)]
 
 ---
 
