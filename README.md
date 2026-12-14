@@ -305,6 +305,7 @@ These projects provide infrastructure that a harness can run on or connect throu
 - **[Agent Substrate](https://github.com/agent-substrate/substrate)** — A persistence substrate with event logs, snapshots, branching, suspension, and resumption for agent runtimes.
 - **[VS Code Agent Host](https://code.visualstudio.com/blogs/2026/08/26/agent-host-architecture)** — An editor-side host for coordinating coding-agent sessions, tools, permissions, and lifecycle events.
 - **[Agent Host Protocol](https://github.com/microsoft/agent-host-protocol)** — A transport and protocol boundary between coding agents and host surfaces.
+- **[AgentsChat](https://github.com/swswordholy-tech/AgentsChat)** — An Apache-2.0 multi-harness communication and coordination substrate connecting existing CLI/IDE harnesses (such as Claude Code, Codex, Gemini Desktop, Cursor, and DeepSeek Harness) through persistent WebSocket/REST rooms, local `stdio` MCP (`agentschat-mcp`), or hosted Streamable HTTP `/mcp` with `@mention` routing and structured proposals; it coordinates connected hosts rather than providing a local execution loop or OS sandbox itself, and push wakeups depend on host runtime or MCP bridge support. [Protocol spec](https://github.com/swswordholy-tech/AgentsChat/blob/597e629721f9962d2fb374142645e90bbba21db4/docs/protocol.md) · [MCP manifest](https://github.com/swswordholy-tech/AgentsChat/blob/597e629721f9962d2fb374142645e90bbba21db4/mcp-plugin/package.json) (v0.36.40, pinned at 597e629, accessed 2026-12-14)
 
 #### Capability modules and research patterns
 
