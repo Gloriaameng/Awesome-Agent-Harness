@@ -305,6 +305,7 @@ These projects provide infrastructure that a harness can run on or connect throu
 - **[Agent Substrate](https://github.com/agent-substrate/substrate)** — A persistence substrate with event logs, snapshots, branching, suspension, and resumption for agent runtimes.
 - **[VS Code Agent Host](https://code.visualstudio.com/blogs/2026/08/26/agent-host-architecture)** — An editor-side host for coordinating coding-agent sessions, tools, permissions, and lifecycle events.
 - **[Agent Host Protocol](https://github.com/microsoft/agent-host-protocol)** — A transport and protocol boundary between coding agents and host surfaces.
+- **[ZAL (ZeroLog Agent Language)](https://github.com/ZerologCH/zal)** — Statically typed agent workflow language with an IR, a VM and Cranelift JIT/AOT backends. Source-available under BSL 1.1 (not OSI open source); each release converts to Apache 2.0 four years after its first public release (0.1.0: 2030-11-07). Pre-execution capability/effect and `Secret<T>` leak checks, per-call external authorization, `budget(..)` scopes and append-only JSONL checkpoints (`JournalStore`). Nested-workflow and memory budgets are reserved, not enforced. [Language spec](https://github.com/ZerologCH/zal/blob/bc7b50d736746c9573632914a036ebcc36d4e492/SPEC.md) (pinned at bc7b50d, v0.4.0-dev, accessed 2026-12-12).
 
 #### Capability modules and research patterns
 
