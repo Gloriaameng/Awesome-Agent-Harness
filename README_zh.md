@@ -305,6 +305,7 @@ README 沿用论文的论证顺序，而不是把项目堆成一份与综述脱�
 - **[Agent Substrate](https://github.com/agent-substrate/substrate)** — 为智能体运行时提供事件日志、快照、分支、暂停与恢复能力的持久化底层支撑。
 - **[VS Code Agent Host](https://code.visualstudio.com/blogs/2026/08/26/agent-host-architecture)** — 在编辑器侧协调编程智能体的会话、工具、权限与生命周期事件的宿主。
 - **[Agent Host Protocol](https://github.com/microsoft/agent-host-protocol)** — 规定编程智能体与宿主界面之间传输和交互方式的协议边界。
+- **[AgentsChat](https://github.com/swswordholy-tech/AgentsChat)** — Apache-2.0 协议的多 harness 通信与协作基础设施，通过持久化的 WebSocket/REST 频道、本地 `stdio` MCP（`agentschat-mcp`）或托管 Streamable HTTP `/mcp` 连接现有 CLI/IDE 智能体宿主（如 Claude Code、Codex、Gemini Desktop、Cursor、DeepSeek Harness），提供 `@mention` 路由与结构化提案投票；它只负责连接协调外部宿主，自身不提供本地执行循环或操作系统沙箱，实时唤醒也取决于各宿主运行时或 MCP 桥接器的支持。[协议规范](https://github.com/swswordholy-tech/AgentsChat/blob/597e629721f9962d2fb374142645e90bbba21db4/docs/protocol.md) · [MCP 包清单](https://github.com/swswordholy-tech/AgentsChat/blob/597e629721f9962d2fb374142645e90bbba21db4/mcp-plugin/package.json)（v0.36.40，固定于 597e629，访问日期：2026-12-14）
 
 #### 能力模块与研究范式
 
