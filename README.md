@@ -331,6 +331,7 @@ These projects are evaluated for their focused capability or research pattern ra
 - **[AgentCompass](https://arxiv.org/abs/2607.13705)** — Infrastructure that separates benchmark, harness, and environment for reproducible agent evaluation.
 - **[BrowserGym](https://github.com/ServiceNow/BrowserGym)** — A common environment and evaluation layer for web-agent research.
 - **[lm-evaluation-harness](https://github.com/EleutherAI/lm-evaluation-harness)** — A widely used evaluation runner for language models; included as the lineage and naming reference for modern agent harness evaluation.
+- **[decision-model-leaderboard](https://github.com/huytieu/decision-model-leaderboard)** — Benchmark and public leaderboard for small decision models (classifier-style LLM calls), ranked on accuracy and latency; includes an MCP server.
 
 ---
 
