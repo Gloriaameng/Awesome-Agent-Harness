@@ -27,7 +27,7 @@ Harness统筹重复行动、上下文、状态与证据。L展示代表性生命
 
 这是综述论文 **《Agent Harness for Large Language Model Agents: A Survey》** 的官方仓库。论文是整个项目的中心：它界定研究对象，提出 ETCSLV 分析框架，梳理历史来源，比较代表系统，并组织评测版图与研究议程。下面的资源索引用于在论文版本之间持续维护这套证据基础。
 
-📄 **[论文 v4](./Agent_Harness_for_LLM_Agents__A_Survey__v4.pdf)** · 🌐 **[已归档预印本 v3](https://www.preprints.org/manuscript/202604.0428/v3)** · 🗂️ **资源索引 2026.10**（矩阵与论文正文审查索引截至 2026-10-13）· **论文 v5 正在修订**
+🌐 **[预印本 v4](https://www.preprints.org/manuscript/202604.0428/v4)** · 🗂️ **资源索引 2026.10**（矩阵与论文正文审查索引截至 2026-10-13）
 
 [综述贡献](#这篇综述做了什么) · [概念框架](#1-概念框架) · [系统版图](#3-系统版图) · [评测版图](#4-评测版图) · [研究资料库](#5-研究资料库)
 
@@ -35,11 +35,10 @@ Harness统筹重复行动、上下文、状态与证据。L展示代表性生命
 
 ## 阅读与引用综述
 
-**Qianyu Meng 等（2026），《Agent Harness for Large Language Model Agents: A Survey》。** 仓库内公开的 PDF 为 **v4**；当前 DOI 对应已归档的 **v3** 预印本。论文 v5 的正文、图片与参考文献仍在修订，尚未发布。
+**Qianyu Meng 等（2026），《Agent Harness for Large Language Model Agents: A Survey》。** 修订稿已在Preprints.org发布，平台版本为v4。
 
-- **阅读全文：**[论文 v4 PDF](./Agent_Harness_for_LLM_Agents__A_Survey__v4.pdf)
-- **预印本：**[已归档 v3 页面](https://www.preprints.org/manuscript/202604.0428/v3)
-- **引用：**[DOI 10.20944/preprints202604.0428.v3](https://doi.org/10.20944/preprints202604.0428.v3)
+- **预印本：**[v4正式页面](https://www.preprints.org/manuscript/202604.0428/v4)
+- **引用：**[DOI 10.20944/preprints202604.0428.v4](https://doi.org/10.20944/preprints202604.0428.v4)
 
 ```bibtex
 @article{meng2026agentharness,
@@ -48,8 +47,8 @@ Harness统筹重复行动、上下文、状态与证据。L展示代表性生命
                Wu, Wei and Jiang, Wenyuan and Wang, Qimeng and
                Lu, Chengqiang and Gao, Yan and Wu, Yi and Hu, Yao},
   year      = {2026},
-  doi       = {10.20944/preprints202604.0428.v3},
-  url       = {https://www.preprints.org/manuscript/202604.0428/v3},
+  doi       = {10.20944/preprints202604.0428.v4},
+  url       = {https://www.preprints.org/manuscript/202604.0428/v4},
   publisher = {Preprints}
 }
 ```
@@ -730,9 +729,9 @@ Meta-Harness通过候选harness代码、任务评测、执行轨迹与累积历�
 | 资源索引 | **2026.10** | 矩阵与论文正文审查索引截至 **2026-10-13** | 持续更新的目录；增量条目审查至 **2026-10-29** |
 | 仓库论文 | **v4** | 2026-04-14 | [公开 PDF](./Agent_Harness_for_LLM_Agents__A_Survey__v4.pdf) |
 | 已归档预印本 | **v3** | 2026-04-09 | [DOI 记录](https://doi.org/10.20944/preprints202604.0428.v3) |
-| 论文 v5 | 修订中 | — | 正文、图片与参考文献正在审查 |
+| 最新预印本 | **v4** | 2026-12 | [已发布修订稿](https://www.preprints.org/manuscript/202604.0428/v4) |
 
-仓库目前公开的是**论文 v4**。资源索引的更新时间更晚，是为综述持续维护的证据层；论文 v5 将在正文、图片和参考文献完成审查后纳入已核验材料。完整引用信息见 [README 顶部](#阅读与引用综述)。
+最新版预印本与引用信息见[阅读与引用综述](#阅读与引用综述)。
 
 ### 参与贡献
 
@@ -754,7 +753,8 @@ Meta-Harness通过候选harness代码、任务评测、执行轨迹与累积历�
 |---|---|---|---|
 | 资源索引 | **2026.10** | 2026-10-29 | 增量审查并收录 Orbi、SciΠvot、booking-truth 与 TabAgent；同步中英文条目，明确矩阵与论文正文审查索引的证据截止日期 |
 | 资源索引 | **2026.10** | 2026-10-14 | 恢复论文标题、引用与综述叙事；页首仅保留星标数、参考资料总数与许可证；开放证据矩阵由 20 项扩为 34 项，并补入八条办公与个人智能体路线；新增 4—10 月出现的系统、基准、架构报告与完整分类目录；使用通行术语和自然、严谨的书面表达重写中文版 README |
-| 论文 | **v4** | 2026-04-14 | 当前仓库 PDF；早于 2026.10 资源索引 |
+| 最新预印本 | **v4** | 2026-12 | [Preprints.org](https://www.preprints.org/manuscript/202604.0428/v4) |
+| 历史仓库 PDF | **v4** | 2026-04-14 | 早于 2026.10 资源索引 |
 | 已归档预印本 | **v3** | 2026-04-09 | DOI 对应的公开预印本 |
 
 ---

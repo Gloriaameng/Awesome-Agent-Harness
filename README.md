@@ -27,7 +27,7 @@ The harness governs repeated action, context, state and evidence. Lifecycle hook
 
 This is the official repository for **_Agent Harness for Large Language Model Agents: A Survey_**. The paper is the center of the project: it defines the object of study, introduces the ETCSLV analytical framework, reconstructs the field's historical lineages, compares representative systems, and sets an evaluation and research agenda. The resource index below keeps the survey's evidence base current between paper releases.
 
-📄 **[Paper v4](./Agent_Harness_for_LLM_Agents__A_Survey__v4.pdf)** · 🌐 **[Archived preprint v3](https://www.preprints.org/manuscript/202604.0428/v3)** · 🗂️ **Resource Index 2026.10** (matrix and manuscript-review evidence index cutoff: 2026-10-13) · **Paper v5 is in revision**
+🌐 **[Preprints.org v4](https://www.preprints.org/manuscript/202604.0428/v4)** · 🗂️ **Resource Index 2026.10** (matrix and manuscript-review evidence index cutoff: 2026-10-13)
 
 [Survey contributions](#what-this-survey-contributes) · [Framework](#1-conceptual-framework) · [Systems](#3-system-landscape) · [Benchmarks](#4-evaluation-landscape) · [Research library](#5-research-library)
 
@@ -35,11 +35,10 @@ This is the official repository for **_Agent Harness for Large Language Model Ag
 
 ## Read and Cite the Survey
 
-**Qianyu Meng et al. (2026), _Agent Harness for Large Language Model Agents: A Survey_.** The repository PDF is **v4**; the current DOI resolves to the archived **v3** preprint. Paper v5 remains unpublished while its manuscript, figures, and references are being revised.
+**Qianyu Meng et al. (2026), _Agent Harness for Large Language Model Agents: A Survey_.** The revised survey is available as Preprints.org v4.
 
-- **Read:** [Paper v4 PDF](./Agent_Harness_for_LLM_Agents__A_Survey__v4.pdf)
-- **Preprint:** [Archived v3 record](https://www.preprints.org/manuscript/202604.0428/v3)
-- **Cite:** [DOI 10.20944/preprints202604.0428.v3](https://doi.org/10.20944/preprints202604.0428.v3)
+- **Preprint:** [Published v4 record](https://www.preprints.org/manuscript/202604.0428/v4)
+- **Cite:** [DOI 10.20944/preprints202604.0428.v4](https://doi.org/10.20944/preprints202604.0428.v4)
 
 ```bibtex
 @article{meng2026agentharness,
@@ -48,8 +47,8 @@ This is the official repository for **_Agent Harness for Large Language Model Ag
                Wu, Wei and Jiang, Wenyuan and Wang, Qimeng and
                Lu, Chengqiang and Gao, Yan and Wu, Yi and Hu, Yao},
   year      = {2026},
-  doi       = {10.20944/preprints202604.0428.v3},
-  url       = {https://www.preprints.org/manuscript/202604.0428/v3},
+  doi       = {10.20944/preprints202604.0428.v4},
+  url       = {https://www.preprints.org/manuscript/202604.0428/v4},
   publisher = {Preprints}
 }
 ```
@@ -732,9 +731,9 @@ This is an **opinionated research index**. An entry belongs when it contributes 
 | Resource index | **2026.10** | Matrix and manuscript-review evidence index cutoff: **2026-10-13** | Living directory; incremental entries reviewed through **2026-10-29** |
 | Repository paper | **v4** | 2026-04-14 | [Public PDF](./Agent_Harness_for_LLM_Agents__A_Survey__v4.pdf) |
 | Archived preprint | **v3** | 2026-04-09 | [DOI record](https://doi.org/10.20944/preprints202604.0428.v3) |
-| Paper v5 | In revision | — | The manuscript, figures, and references are under review |
+| Current preprint | **v4** | 2026-12 | [Published revision](https://www.preprints.org/manuscript/202604.0428/v4) |
 
-The repository currently publishes **Paper v4**. The resource index is newer and serves as the survey's living evidence layer; Paper v5 will incorporate reviewed material after the manuscript, figures, and references are complete. The full citation is kept [near the top of this README](#read-and-cite-the-survey).
+For the published revision and citation, see [Read and Cite the Survey](#read-and-cite-the-survey).
 
 ### Contributing
 
@@ -756,7 +755,8 @@ Corrections and suggestions: gloriamenng@gmail.com · wangyanan@mail.dlut.edu.cn
 |---|---|---|---|
 | Resource index | **2026.10** | 2026-10-29 | Incrementally reviewed and added Orbi, SciΠvot, booking-truth, and TabAgent; synchronized both READMEs and clarified the matrix and manuscript-review evidence cutoff |
 | Resource index | **2026.10** | 2026-10-14 | Restored the paper title, citation, and survey narrative; reduced the header to stars, total references, and license; expanded the open evidence matrix from 20 to 34 systems, including eight workplace and personal-agent routes; added April–October systems, benchmarks, architecture reports, and a categorized full directory; rewrote the Chinese README with standard terminology and natural formal prose |
-| Paper | **v4** | 2026-04-14 | Current repository PDF; predates the 2026.10 resource index |
+| Current preprint | **v4** | 2026-12 | [Preprints.org](https://www.preprints.org/manuscript/202604.0428/v4) |
+| Historical repository PDF | **v4** | 2026-04-14 | Predates the 2026.10 resource index |
 | Archived preprint | **v3** | 2026-04-09 | DOI-linked public preprint |
 
 ---

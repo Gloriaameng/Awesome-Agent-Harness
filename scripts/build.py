@@ -113,7 +113,6 @@ def head(t, base, url, alt_url):
 <meta name="citation_online_date" content="{DATE_PUBLISHED.replace('-', '/')}">
 <meta name="citation_publisher" content="Preprints">
 <meta name="citation_doi" content="{DOI}">
-<meta name="citation_pdf_url" content="{PDF_RAW}">
 <meta name="citation_abstract_html_url" content="{SITE}">
 <meta name="citation_language" content="en">
 <meta property="og:type" content="article">

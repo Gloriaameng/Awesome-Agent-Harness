@@ -3,11 +3,9 @@
 
 SITE = "https://gloriaameng.github.io/Awesome-Agent-Harness/"
 REPO = "https://github.com/Gloriaameng/Awesome-Agent-Harness"
-PDF = REPO + "/blob/main/Agent_Harness_for_LLM_Agents__A_Survey__v4.pdf"
-PDF_RAW = "https://raw.githubusercontent.com/Gloriaameng/Awesome-Agent-Harness/main/Agent_Harness_for_LLM_Agents__A_Survey__v4.pdf"
-DOI = "10.20944/preprints202604.0428.v3"
+DOI = "10.20944/preprints202604.0428.v4"
 DOI_URL = "https://doi.org/" + DOI
-PREPRINT = "https://www.preprints.org/manuscript/202604.0428/v3"
+PREPRINT = "https://www.preprints.org/manuscript/202604.0428/v4"
 HF = "https://huggingface.co/datasets/GloriaaaM/LLM-Agent-Harness-Survey"
 TITLE = "Agent Harness for Large Language Model Agents: A Survey"
 DATE_PUBLISHED = "2026-04-07"
@@ -50,7 +48,7 @@ EN = dict(
     github="GitHub", switch_label="中文", switch_aria="阅读中文版",
     kicker="Survey · Preprint 2026",
     equal="Equal contribution", corresponding="Corresponding author",
-    links=[("Paper (PDF)", PDF, True), ("DOI", DOI_URL, False), ("Code & Index", REPO, False), ("Dataset", HF, False), ("BibTeX", "#cite", False)],
+    links=[("Preprint v4", PREPRINT, True), ("DOI", DOI_URL, False), ("Code & Index", REPO, False), ("Dataset", HF, False), ("BibTeX", "#cite", False)],
     tldr="Agent behavior is a property of the model–harness–environment configuration, not of the model alone. We define the agent harness, decompose it into six runtime functions (ETCSLV), code 34 systems against first-party evidence, and map how harness effects are evaluated.",
     tldr_label="TL;DR",
     hero_alt="Agent harness architecture: the model, harness, and environment exchange inputs, actions, and observations; the harness comprises execution, tools, context, state, lifecycle, and evaluation interface.",
@@ -175,7 +173,7 @@ EN = dict(
     ],
 
     cite_h="Citation",
-    cite_note="Please cite the archived preprint.",
+    cite_note="Please cite version 4 of the preprint.",
     copy="Copy", copied="Copied.", copy_fail="Copy failed; select the text manually.",
 
     footer="Official project page of the survey. Code, data, and the living evidence index:",
@@ -192,7 +190,7 @@ ZH = dict(
     github="GitHub", switch_label="English", switch_aria="Read the English version",
     kicker="综述 · 预印本 · 2026",
     equal="同等贡献", corresponding="通讯作者",
-    links=[("论文 PDF", PDF, True), ("DOI", DOI_URL, False), ("代码与资源索引", REPO, False), ("数据集", HF, False), ("BibTeX", "#cite", False)],
+    links=[("预印本 v4", PREPRINT, True), ("DOI", DOI_URL, False), ("代码与资源索引", REPO, False), ("数据集", HF, False), ("BibTeX", "#cite", False)],
     tldr="智能体行为是模型—harness—环境这一完整配置的属性，而非模型单独的属性。本文界定 agent harness，将其分解为六类运行时功能（ETCSLV），依据第一方证据对 34 个系统进行编码比较，并梳理 harness 效应的评测方法。",
     tldr_label="要点",
     hero_alt="Agent harness 架构图：模型、harness 与环境之间传递输入、动作与观察；harness 由执行循环、工具注册表、上下文管理器、状态存储、生命周期钩子与评测接口构成。",
@@ -317,7 +315,7 @@ ZH = dict(
     ],
 
     cite_h="引用",
-    cite_note="请引用已归档的预印本版本。",
+    cite_note="请引用预印本v4。",
     copy="复制", copied="已复制。", copy_fail="复制失败，请手动选择文本。",
 
     footer="本综述的官方项目主页。代码、数据与持续维护的证据索引见：",
