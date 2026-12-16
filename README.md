@@ -305,6 +305,7 @@ These projects provide infrastructure that a harness can run on or connect throu
 - **[Agent Substrate](https://github.com/agent-substrate/substrate)** — A persistence substrate with event logs, snapshots, branching, suspension, and resumption for agent runtimes.
 - **[VS Code Agent Host](https://code.visualstudio.com/blogs/2026/08/26/agent-host-architecture)** — An editor-side host for coordinating coding-agent sessions, tools, permissions, and lifecycle events.
 - **[Agent Host Protocol](https://github.com/microsoft/agent-host-protocol)** — A transport and protocol boundary between coding agents and host surfaces.
+- **[AgentBox](https://github.com/madarco/agentbox)** — A sandbox layer for coding-agent harnesses: runs Claude Code, Codex or other agents in parallel, each in an isolated container or VM with its own git branch, while git credentials and push approval stay on the host.
 
 #### Capability modules and research patterns
 
