@@ -290,6 +290,7 @@ README 沿用论文的论证顺序，而不是把项目堆成一份与综述脱�
 - **[Gemini CLI](https://github.com/google-gemini/gemini-cli)** — Google 较早开源的终端智能体。其面向普通用户的服务已于 2026 年 6 月迁移到 Antigravity CLI，原仓库仍可作为架构历史资料。[迁移公告](https://github.com/google-gemini/gemini-cli/discussions/27274)
 - **[Mercury CLI](https://github.com/Whq02/MercuryCLI)** — 开源（Apache-2.0）终端编程智能体，内置 DAP 调试器（打包 Python 与 JavaScript 适配器）以及覆盖 57 种语言的语法树检索与改写，支持云端或本地模型。 [调试器文档](https://github.com/Whq02/MercuryCLI/blob/3fea691a4da1c725375b2d65063a0858d6372b23/docs/DEBUGGER.md) · [结构化模式文档](https://github.com/Whq02/MercuryCLI/blob/3fea691a4da1c725375b2d65063a0858d6372b23/docs/STRUCTURAL-PATTERNS.md)（固定于 3fea691，v1.1.4，访问于 2026-12-06）
 - **[AgentForge](https://github.com/MohitGoyal09/AgentForge)** — Python 终端编程智能体 harness，将工具审批、生命周期钩子、MCP 集成和会话检查点分为独立模块。[v0.1.4 架构文档](https://github.com/MohitGoyal09/AgentForge/blob/19ac59ab0fc8b2fb0a25a2849ea72add2e21f76f/docs/architecture.md)（访问日期：2026-12-09）。
+- **[Ruvo](https://github.com/nri99/ruvo)** — 基于 llama.cpp 的本地优先个人智能体 harness：按角色划分的智能体（编程、调研、文件、日常事务），发送、付款和预订等操作由代码强制审批，编程智能体的权限模式由服务器强制执行；每次发布前都会重跑所有已教授的课程，确保已学会的行为不会退化。[v0.30.0 架构文档](https://github.com/nri99/ruvo/blob/300cb80c53df88d19d7d28d09e8ba12744f79c3e/docs/architecture.md) · [发布门禁](https://github.com/nri99/ruvo/blob/300cb80c53df88d19d7d28d09e8ba12744f79c3e/scripts/eval/guard.mjs)（固定于 300cb80，v0.30.0，访问于 2026-12-16）
 
 #### 长时运行与领域型 Harness
 
