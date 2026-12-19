@@ -394,6 +394,7 @@ README 沿用论文的论证顺序，而不是把项目堆成一份与综述脱�
 - **[HAL](https://arxiv.org/abs/2510.11977)** — 为智能体评测提供统一的执行与排行榜基础设施。
 - **[booking-truth](https://github.com/B0yko/booking-truth)** — 根据沙箱日历与 CRM 的状态评测预约智能体，分别注入写入已提交和未提交时的超时故障，以检验重试保护机制；真实服务适配器尚未经在线验证。
 - **[SurfaceLoom](https://github.com/LeonEvo1103/surfaceloom)** — 支持智能体通过本地 `stdio` 或回环 MCP（npm 已发布 `@surfaceloom/*`）运行已注册测试用例并读取报告，但不掌握裁决权；在由 Playwright 驱动的受控浏览器夹具中，用封闭工具调用账本与独立资源探针交叉核验工具审批（已完成 macOS 辅助功能夹具实测，Windows TypeScript 到 UIA 的在线验证仍待完成）。[README](https://github.com/LeonEvo1103/surfaceloom/blob/899b4cfb239622ce4c8afca43790a4885e0eda3b/README.md) · [能力与证据说明](https://github.com/LeonEvo1103/surfaceloom/blob/899b4cfb239622ce4c8afca43790a4885e0eda3b/docs/framework/capabilities.md)（v0.2.0-alpha.1，固定于 899b4cf，访问于 2026-12-11）
+- **[Do Agent Benchmarks Do What They Say?](https://arxiv.org/abs/2609.37315v2)** — 检查智能体基准的工具层：把每个工具面向智能体的描述写成可执行契约，并在基准自身代码上运行。在所研究的四个基准（34 个会修改状态的工具）中，确认了七个工具缺陷和一个评测器特性；这些是这四个基准内的发现，并非普遍缺陷率。[代码与契约](https://github.com/rohithreddybc/tool-contract-conformance/tree/72d4c88f2716f496a2f58afe97c7bcc12b335494) · [发现汇总表](https://github.com/rohithreddybc/tool-contract-conformance/blob/72d4c88f2716f496a2f58afe97c7bcc12b335494/paper/tables/table3_findings_totals.md) · [已验证发现](https://github.com/rohithreddybc/tool-contract-conformance/blob/72d4c88f2716f496a2f58afe97c7bcc12b335494/FINDINGS-VERIFIED.md)（arXiv v2，固定于 72d4c88，访问于 2026-12-19）
 
 ### 任务环境
 
