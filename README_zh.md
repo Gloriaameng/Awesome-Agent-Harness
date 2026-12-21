@@ -232,6 +232,7 @@ README 沿用论文的论证顺序，而不是把项目堆成一份与综述脱�
 - **[theloop](https://github.com/paveler/theloop)** — 无状态的 HTTP 智能体循环引擎：每次运行请求都携带模型、密钥、历史、工具和限制，而历史、审批和计费保留在调用方后端；写操作工具只返回延迟执行的意图，不直接执行变更。
 - **[harness9](https://github.com/ZhangShenao/harness9)** — 可嵌入应用的Go SDK，支持自定义工具和类型化事件，跨次运行所需的对话历史由宿主应用传入。 [SDK设计](https://github.com/ZhangShenao/harness9/blob/1bac488b23575d40ebf154236bd75b752e18ea7d/docs/apache-readiness/sdk-design.md)
 - **[Astreus](https://github.com/astreus-ai/astreus)** — 用TypeScript实现的智能体运行时，按依赖关系调度工作流节点，支持设置单个节点的超时时间和并发上限。 [图执行逻辑](https://github.com/astreus-ai/astreus/blob/ae12b72b3179922064f7875702c9703bebbc1f8c/src/graph/index.ts#L600-L871)
+- **[RocketRide](https://github.com/rocketride-org/rocketride-server)** — 提供C++运行时及Python和TypeScript SDK，用于构建、运行和调试智能体工作流。
 
 #### 持久型、上层编排型、操作系统与运维型 Harness
 

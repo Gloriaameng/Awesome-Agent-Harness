@@ -232,6 +232,7 @@ The four featured systems above are joined by ten coding harnesses in the compar
 - **[theloop](https://github.com/paveler/theloop)** — A stateless HTTP agent-loop engine: each run request carries the model, key, history, tools, and limits, while history, approvals, and billing stay in the caller's backend; write tools return deferred intents instead of performing mutations.
 - **[harness9](https://github.com/ZhangShenao/harness9)** — An embeddable Go SDK for running agents with custom tools and typed events, with conversation history supplied by the host application across runs. [SDK design](https://github.com/ZhangShenao/harness9/blob/1bac488b23575d40ebf154236bd75b752e18ea7d/docs/apache-readiness/sdk-design.md)
 - **[Astreus](https://github.com/astreus-ai/astreus)** — A TypeScript runtime that schedules workflow nodes by dependency order and supports per-node timeouts and a concurrency limit. [Graph execution](https://github.com/astreus-ai/astreus/blob/ae12b72b3179922064f7875702c9703bebbc1f8c/src/graph/index.ts#L600-L871)
+- **[RocketRide](https://github.com/rocketride-org/rocketride-server)** — A C++ runtime with Python and TypeScript SDKs for building, running and debugging agent workflows.
 
 #### Persistent, meta, OS, and operational harnesses
 
