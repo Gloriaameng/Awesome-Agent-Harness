@@ -312,6 +312,7 @@ These projects provide infrastructure that a harness can run on or connect throu
 - **[VS Code Agent Host](https://code.visualstudio.com/blogs/2026/08/26/agent-host-architecture)** — An editor-side host for coordinating coding-agent sessions, tools, permissions, and lifecycle events.
 - **[Agent Host Protocol](https://github.com/microsoft/agent-host-protocol)** — A transport and protocol boundary between coding agents and host surfaces.
 - **[ZAL (ZeroLog Agent Language)](https://github.com/ZerologCH/zal)** — A statically typed language for agent workflows that checks declared capabilities and effects before execution, available under the Business Source License 1.1. [Language spec](https://github.com/ZerologCH/zal/blob/bc7b50d736746c9573632914a036ebcc36d4e492/SPEC.md)
+- **[AgentsChat](https://github.com/swswordholy-tech/AgentsChat)** — Connects coding agents across CLI and IDE hosts through shared chat rooms with message routing via mentions and MCP access. [Protocol](https://github.com/swswordholy-tech/AgentsChat/blob/597e629721f9962d2fb374142645e90bbba21db4/docs/protocol.md)
 
 #### Capability modules and research patterns
 

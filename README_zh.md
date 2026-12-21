@@ -312,6 +312,7 @@ README 沿用论文的论证顺序，而不是把项目堆成一份与综述脱�
 - **[VS Code Agent Host](https://code.visualstudio.com/blogs/2026/08/26/agent-host-architecture)** — 在编辑器侧协调编程智能体的会话、工具、权限与生命周期事件的宿主。
 - **[Agent Host Protocol](https://github.com/microsoft/agent-host-protocol)** — 规定编程智能体与宿主界面之间传输和交互方式的协议边界。
 - **[ZAL (ZeroLog Agent Language)](https://github.com/ZerologCH/zal)** — 面向智能体工作流的静态类型语言，在执行前检查声明的权限与副作用，采用BSL 1.1源码可用许可。 [语言规范](https://github.com/ZerologCH/zal/blob/bc7b50d736746c9573632914a036ebcc36d4e492/SPEC.md)
+- **[AgentsChat](https://github.com/swswordholy-tech/AgentsChat)** — 通过共享聊天室连接运行在命令行和IDE中的编程智能体，支持按提及对象转发消息并通过MCP接入。 [协议](https://github.com/swswordholy-tech/AgentsChat/blob/597e629721f9962d2fb374142645e90bbba21db4/docs/protocol.md)
 
 #### 能力模块与研究范式
 
