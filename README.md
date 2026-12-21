@@ -480,6 +480,7 @@ The hardest harness problems appear where execution, context, state, permissions
 - <u>Ignore Previous Prompt</u>: **"Ignore Previous Prompt: Attack Techniques For Language Models"**. *Perez & Ribeiro.* NeurIPS ML Safety Workshop 2022. [[Paper](https://arxiv.org/abs/2211.09527)]
 - <u>AgentFlow</u>†: **"Synthesizing Multi-Agent Harnesses for Vulnerability Discovery"**. *Liu et al.* arXiv 2026. [[Paper](https://arxiv.org/abs/2604.20801)]
 - <u>LEASH</u>†: **"LEASH: Stay Safe in Agentic Robotics"**. *Zhu et al.* arXiv 2026. [[Paper](https://arxiv.org/abs/2611.14115)] [[Code](https://github.com/zhuqinfeng1999/LEASH)] Checks tasks and actions against visual context and reviews irreversible operations before execution.
+- <u>IntentCap</u>: **"LLM Agent Capabilities Should Follow Task Intent and Context Source"**. *Zheng et al.* AgenticOS @ SOSP 2026. [[Paper](https://os-for-agent.github.io/papers/AgenticOS_SOSP_2026_paper_29.pdf)] Constrains tool permissions using task intent and the source of each instruction.
 
 #### Evaluation & Benchmarking
 
@@ -625,6 +626,7 @@ Illustrative coordination patterns expose different identity, authority, state-c
 - <u>Repo2Run</u>†: **"Repo2Run: Automated Building Executable Environment for Code Repository at Scale"**. *Hu et al.* arXiv 2025. [[Paper](https://arxiv.org/abs/2502.13681)]
 - <u>Policy-First</u>†: **"Guardrails as Infrastructure: Policy-First Control for Tool-Orchestrated Workflows"**. *Sigdel & Baral.* arXiv 2026. [[Paper](https://arxiv.org/abs/2603.18059)]
 - <u>Strong-Weak Collaboration</u>: **"An Empirical Study on Strong-Weak Model Collaboration for Repo-level Code Generation"**. *Gandhi et al.* EMNLP 2025. [[Paper](https://aclanthology.org/2025.emnlp-main.1043/)] [[Code](https://github.com/shubhamrgandhi/codegen-strong-weak-collab)]
+- <u>AgentPProf</u>: **"AgentPProf: Semantic Profiler for AI Agents"**. *Zheng et al.* AgenticOS @ SOSP 2026. [[Paper](https://os-for-agent.github.io/papers/AgenticOS_SOSP_2026_paper_27.pdf)] [[Code](https://github.com/eunomia-bpf/agentsight)] Converts agent traces into pprof profiles to attribute resource use to tasks.
 
 ---
 

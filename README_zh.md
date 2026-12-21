@@ -480,6 +480,7 @@ README 沿用论文的论证顺序，而不是把项目堆成一份与综述脱�
 - <u>Ignore Previous Prompt</u>: **"Ignore Previous Prompt: Attack Techniques For Language Models"**. *Perez & Ribeiro.* NeurIPS ML Safety Workshop 2022. [[论文](https://arxiv.org/abs/2211.09527)]
 - <u>AgentFlow</u>†: **"Synthesizing Multi-Agent Harnesses for Vulnerability Discovery"**. *Liu et al.* arXiv 2026. [[论文](https://arxiv.org/abs/2604.20801)]
 - <u>LEASH</u>†: **"LEASH: Stay Safe in Agentic Robotics"**. *Zhu et al.* arXiv 2026. [[论文](https://arxiv.org/abs/2611.14115)] [[代码](https://github.com/zhuqinfeng1999/LEASH)] 结合视觉上下文检查机器人任务与动作，在执行不可逆操作前再次审核。
+- <u>IntentCap</u>: **"LLM Agent Capabilities Should Follow Task Intent and Context Source"**. *Zheng et al.* AgenticOS @ SOSP 2026. [[论文](https://os-for-agent.github.io/papers/AgenticOS_SOSP_2026_paper_29.pdf)] 结合任务意图和上下文来源限制智能体的工具权限。
 
 #### 评测与基准测试
 
@@ -626,6 +627,7 @@ README 沿用论文的论证顺序，而不是把项目堆成一份与综述脱�
 - <u>Repo2Run</u>†: **"Repo2Run: Automated Building Executable Environment for Code Repository at Scale"**. *Hu et al.* arXiv 2025. [[论文](https://arxiv.org/abs/2502.13681)]
 - <u>Policy-First</u>†: **"Guardrails as Infrastructure: Policy-First Control for Tool-Orchestrated Workflows"**. *Sigdel & Baral.* arXiv 2026. [[论文](https://arxiv.org/abs/2603.18059)]
 - <u>Strong-Weak Collaboration</u>: **"An Empirical Study on Strong-Weak Model Collaboration for Repo-level Code Generation"**. *Gandhi et al.* EMNLP 2025. [[论文](https://aclanthology.org/2025.emnlp-main.1043/)] [[代码](https://github.com/shubhamrgandhi/codegen-strong-weak-collab)]
+- <u>AgentPProf</u>: **"AgentPProf: Semantic Profiler for AI Agents"**. *Zheng et al.* AgenticOS @ SOSP 2026. [[论文](https://os-for-agent.github.io/papers/AgenticOS_SOSP_2026_paper_27.pdf)] [[代码](https://github.com/eunomia-bpf/agentsight)] 将智能体轨迹转为pprof性能剖析数据，按任务追踪资源消耗。
 
 ---
 
