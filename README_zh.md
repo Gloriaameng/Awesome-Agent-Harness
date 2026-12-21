@@ -306,6 +306,7 @@ README 沿用论文的论证顺序，而不是把项目堆成一份与综述脱�
 - **[Agent Substrate](https://github.com/agent-substrate/substrate)** — 为智能体运行时提供事件日志、快照、分支、暂停与恢复能力的持久化底层支撑。
 - **[VS Code Agent Host](https://code.visualstudio.com/blogs/2026/08/26/agent-host-architecture)** — 在编辑器侧协调编程智能体的会话、工具、权限与生命周期事件的宿主。
 - **[Agent Host Protocol](https://github.com/microsoft/agent-host-protocol)** — 规定编程智能体与宿主界面之间传输和交互方式的协议边界。
+- **[ZAL (ZeroLog Agent Language)](https://github.com/ZerologCH/zal)** — 面向智能体工作流的静态类型语言，含 IR、虚拟机以及 Cranelift JIT/AOT 后端。采用 BSL 1.1 源码可用许可（并非 OSI 开源）；每个版本在首次公开发布四年后转为 Apache 2.0（0.1.0：2030-11-07）。支持执行前的能力/副作用与 `Secret<T>` 泄漏检查、逐次调用的外部授权、`budget(..)` 预算作用域，以及追加写 JSONL 检查点（`JournalStore`）。嵌套工作流预算与内存预算为保留特性，尚未强制执行。[语言规范](https://github.com/ZerologCH/zal/blob/bc7b50d736746c9573632914a036ebcc36d4e492/SPEC.md)（固定于 bc7b50d，v0.4.0-dev，访问日期：2026-12-12）。
 
 #### 能力模块与研究范式
 
