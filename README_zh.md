@@ -230,7 +230,7 @@ README 沿用论文的论证顺序，而不是把项目堆成一份与综述脱�
 - **[Mastra](https://github.com/mastra-ai/mastra)** — 原生支持 TypeScript 的应用运行时，组合自主智能体、图工作流、工具与 MCP、可持久化的暂停/恢复状态、记忆、可观测性和内置评测。
 - **[Sage](https://github.com/ZHangZHengEric/Sage)** — 有状态的智能体运行时，支持工具与 MCP；独立的 Runner–Evaluator–Tuner 流程保留候选包版本与评测证据，由用户明确选择采用。[RSI 文档](https://github.com/ZHangZHengEric/Sage/blob/6904e83a3ade66d928fcc7b26f534c41d1ffd8f9/docs/en/applications/RSI.md)区分通用运行时的 MCP 支持与 Desktop RSI：后者支持 simple 类型 Agent 和原生工具，MCP 仅限显式配置的 stdio 隔离测试夹具（访问日期：2026-11-06）。
 - **[theloop](https://github.com/paveler/theloop)** — 无状态的 HTTP 智能体循环引擎：每次运行请求都携带模型、密钥、历史、工具和限制，而历史、审批和计费保留在调用方后端；写操作工具只返回延迟执行的意图，不直接执行变更。
-- **[harness9](https://github.com/ZhangShenao/harness9)** — 本地优先的 Go Agent Harness，把事件驱动运行时作为可嵌入的 Go SDK（`github.com/ZhangShenao/harness9/v2`）公开，提供单方法 Provider 接口、函数式自定义工具和类型化运行事件。v2.1.4 的公开 SDK 在内存中保存单次运行的对话历史，并可由调用方传入之前的消息；它没有公开会话持久化或工具授权相关的选项，因此会话存储以及哪些工具调用可以执行，由嵌入它的应用自行决定。[SDK 设计](https://github.com/ZhangShenao/harness9/blob/1bac488b23575d40ebf154236bd75b752e18ea7d/docs/apache-readiness/sdk-design.md)、[harness.go](https://github.com/ZhangShenao/harness9/blob/1bac488b23575d40ebf154236bd75b752e18ea7d/harness.go)、[取消示例](https://github.com/ZhangShenao/harness9/tree/1bac488b23575d40ebf154236bd75b752e18ea7d/examples/cancellation)、[工具失败示例](https://github.com/ZhangShenao/harness9/tree/1bac488b23575d40ebf154236bd75b752e18ea7d/examples/tool-failure)（v2.1.4，访问于 2026-12-18）
+- **[harness9](https://github.com/ZhangShenao/harness9)** — 可嵌入应用的Go SDK，支持自定义工具和类型化事件，跨次运行所需的对话历史由宿主应用传入。 [SDK设计](https://github.com/ZhangShenao/harness9/blob/1bac488b23575d40ebf154236bd75b752e18ea7d/docs/apache-readiness/sdk-design.md)
 
 #### 持久型、上层编排型、操作系统与运维型 Harness
 
@@ -247,7 +247,8 @@ README 沿用论文的论证顺序，而不是把项目堆成一份与综述脱�
 - **[Bello](https://github.com/Makson179/Bello)** — 命令行编码 harness，编码者、运行时监督者、完成度审查者与对抗者角色可分别独立配置，并可选在本地精简工具输出。[README](https://github.com/Makson179/Bello/blob/51f309e65d6c75b6ab382379214f7719cf5b5120/README.md)（固定于 51f309e，访问于 2026-11-30）
 - **[Atlas ADE](https://github.com/The-Anthropocene/ade)** — 叠加在现有编程智能体之上的元 harness（完整支持：Claude Code、Codex；部分支持：OpenCode、Pi、Grok Build；实验性：Antigravity CLI），将每次变更送入嵌套的脚本化循环（独立工作区、构建、独立审查会话、基于代码图选择的测试、合入），以声明式路由表处理每一次停顿，并在 git 中保留持久但不防篡改的记录分支；其防护会拒绝指定类别的错误，硬性约束取决于宿主环境的配置。[架构文档](https://github.com/The-Anthropocene/ade/blob/73d6c8ae36455e5265c7414cb68dabd9a8c09269/ARCHITECTURE.md) · [路由表](https://github.com/The-Anthropocene/ade/blob/73d6c8ae36455e5265c7414cb68dabd9a8c09269/ade/route.toml)（v1.2.0，固定于 73d6c8a，访问日期 2026-12-09）
 - **[AI-Driven Dev](https://github.com/ai-driven-dev/framework)** — 面向现有编程智能体的元 harness：由会话钩子保持同步的文件化项目记忆，以及由技能引导的交付流程，从规格说明经隔离实现与独立的评审角色，到 PR 草稿。可安装到 9 种编程工具；钩子与子智能体的支持程度取决于各工具。[记忆钩子](https://github.com/ai-driven-dev/framework/blob/5bf007dab3eba780be20ff72f477c26607398f53/plugins/aidd-context/hooks/memory.cjs) · [交付技能](https://github.com/ai-driven-dev/framework/blob/5bf007dab3eba780be20ff72f477c26607398f53/plugins/aidd-orchestrator/skills/01-sdlc/SKILL.md)（固定于 5bf007d，v5.15.0，访问于 2026-12-10）
-- **[Horon](https://github.com/Dataojitori/horon)** — 叠加在现有编程智能体之上的记忆与电路 harness（支持 Claude Code、Codex CLI、Antigravity、OpenCode、pi、Qoder、ZCode 与 DeepSeek Harness）：智能体通过 CLI 维护本地 SQLite 概念图谱，并将生命周期事件绑定到传感器、逻辑电路和工具调用前守卫。8 个本地适配器均支持 `PreToolUse` 拦截（`deny`/`block`）与回合末续写/拦截（`Stop`/`PostInvocation`，其中 Qoder 在 `Stop` 时以退出码 2 拦截）；Claude Code、Codex CLI、OpenCode、pi、DeepSeek Harness、Qoder 与 ZCode 可在提示词或工具钩子中直接注入提醒，而 Antigravity 在 `PreInvocation` 注入并将放行路径的工具钩子通知暂存至 `Stop` 或下次调用时排空（Web 连接器仅提供云端记忆，无法运行本地钩子或守卫）。事件匹配默认在本地以正则执行，而可选的语义复筛（`Jev`）与语义检索在配置后可能调用外部模型 API。[电路手册](https://github.com/Dataojitori/horon/blob/99ae275e37b17977368e70a02809823c1fa4ca0e/.agents/skills/horon-circuit/SKILL.md) · [宿主适配器](https://github.com/Dataojitori/horon/tree/99ae275e37b17977368e70a02809823c1fa4ca0e/backend/harness/adapters)（固定于 99ae275，访问于 2026-12-16）
+- **[Horon](https://github.com/Dataojitori/horon)** — 将本地记忆图谱接入编程智能体的生命周期钩子，在支持的宿主中触发提醒或在工具调用前执行检查。 [配置指南](https://github.com/Dataojitori/horon/blob/99ae275e37b17977368e70a02809823c1fa4ca0e/.agents/skills/horon-circuit/SKILL.md)
+- **[PzzaCode](https://github.com/pzzaworks/pzza-code)** — 用独立的tmux会话运行编程智能体，为每个任务创建Git工作树，并集中展示各命令行工具发出的审批请求。 [会话创建](https://github.com/pzzaworks/pzza-code/blob/c5af34c33aaff861cce3ac6b056ec32995559b10/server/lib/session-create.js#L96)
 
 #### 办公与个人智能体 Harness
 
@@ -292,14 +293,13 @@ README 沿用论文的论证顺序，而不是把项目堆成一份与综述脱�
 - **[Gemini CLI](https://github.com/google-gemini/gemini-cli)** — Google 较早开源的终端智能体。其面向普通用户的服务已于 2026 年 6 月迁移到 Antigravity CLI，原仓库仍可作为架构历史资料。[迁移公告](https://github.com/google-gemini/gemini-cli/discussions/27274)
 - **[Mercury CLI](https://github.com/Whq02/MercuryCLI)** — 开源（Apache-2.0）终端编程智能体，内置 DAP 调试器（打包 Python 与 JavaScript 适配器）以及覆盖 57 种语言的语法树检索与改写，支持云端或本地模型。 [调试器文档](https://github.com/Whq02/MercuryCLI/blob/3fea691a4da1c725375b2d65063a0858d6372b23/docs/DEBUGGER.md) · [结构化模式文档](https://github.com/Whq02/MercuryCLI/blob/3fea691a4da1c725375b2d65063a0858d6372b23/docs/STRUCTURAL-PATTERNS.md)（固定于 3fea691，v1.1.4，访问于 2026-12-06）
 - **[AgentForge](https://github.com/MohitGoyal09/AgentForge)** — Python 终端编程智能体 harness，将工具审批、生命周期钩子、MCP 集成和会话检查点分为独立模块。[v0.1.4 架构文档](https://github.com/MohitGoyal09/AgentForge/blob/19ac59ab0fc8b2fb0a25a2849ea72add2e21f76f/docs/architecture.md)（访问日期：2026-12-09）。
-- **[PzzaCode](https://github.com/pzzaworks/pzza-code)** — 面向现有编程智能体 CLI 的桌面编排层：每个智能体运行在独立于界面存活的 tmux 会话中，每个任务拥有独立的 git worktree，同一提示可交给多个智能体并行尝试（Best of N）。审批提示来自智能体 CLI 本身，由应用从终端读取并在统一收件箱中作答；PzzaCode 不拦截工具调用，提交 PR 或合并前的 diff 审阅是界面步骤而非强制关卡（落地时仅检查智能体空闲、无待处理审批且工作区干净）。worktree 仅隔离源码树，除各智能体 CLI 自带的机制外不提供安全沙箱。[会话与 worktree 创建](https://github.com/pzzaworks/pzza-code/blob/c5af34c33aaff861cce3ac6b056ec32995559b10/server/lib/session-create.js#L96) · [Best of N 任务](https://github.com/pzzaworks/pzza-code/blob/c5af34c33aaff861cce3ac6b056ec32995559b10/src/tasks/taskActions.ts#L165) · [审批提示](https://github.com/pzzaworks/pzza-code/blob/c5af34c33aaff861cce3ac6b056ec32995559b10/src/state/permissionPrompts.ts#L13) · [落地检查](https://github.com/pzzaworks/pzza-code/blob/c5af34c33aaff861cce3ac6b056ec32995559b10/src/worktreeLand.ts#L44) · [worktree 测试](https://github.com/pzzaworks/pzza-code/blob/c5af34c33aaff861cce3ac6b056ec32995559b10/server/test/worktree-flow.test.js)（v0.3.0，固定于 c5af34c，访问于 2026-12-10）
 
 #### 长时运行与领域型 Harness
 
 - **[RobotUse](https://github.com/robotuse-team/RobotUse)** — 面向机器人的 Agent harness，结合视觉目标与位姿选择、子 Agent 的局部交互历史，以及用于从执行经验中学习的持久化 playbook；几何计算、运动规划与控制由后端负责。[论文](https://arxiv.org/abs/2610.04929) · [项目主页](https://robotuse-team.github.io/)
 - **[CheetahClaws](https://github.com/SAIL-Research-Lab/cheetahclaws)** — 研究固定模型条件下系统级扩展的 harness，涵盖编排、工具、上下文与并行工作。[论文](https://arxiv.org/abs/2605.26112)
 - **[DataFlow-Harness](https://github.com/OpenDCAI/DataFlow-WebUI)** — 以数据为中心的 harness，用于组合、运行和评测智能体数据工作流。[论文](https://arxiv.org/abs/2607.16617)
-- **[AION](https://github.com/ztxtech/aion)** — 面向时间序列研究的 harness，结合 Magpie 项目 Hook、Orca 任务与独立审查调度，以及按需检查预测起点、共同评估样本、泄漏与范围的能力。[论文](https://arxiv.org/abs/2605.25045) · [项目主页](https://ztxtech.github.io/aion/)（[v2.0.0](https://github.com/ztxtech/aion/releases/tag/v2.0.0)，固定于 3169b07，访问于 2026-12-16）
+- **[AION](https://github.com/ztxtech/aion)** — 为时间序列研究分配执行和复核任务，检查预测窗口是否引入未来信息。 [论文](https://arxiv.org/abs/2605.25045)
 
 #### 持久执行、协议与沙箱基础设施
 
@@ -309,7 +309,7 @@ README 沿用论文的论证顺序，而不是把项目堆成一份与综述脱�
 - **[Agent Substrate](https://github.com/agent-substrate/substrate)** — 为智能体运行时提供事件日志、快照、分支、暂停与恢复能力的持久化底层支撑。
 - **[VS Code Agent Host](https://code.visualstudio.com/blogs/2026/08/26/agent-host-architecture)** — 在编辑器侧协调编程智能体的会话、工具、权限与生命周期事件的宿主。
 - **[Agent Host Protocol](https://github.com/microsoft/agent-host-protocol)** — 规定编程智能体与宿主界面之间传输和交互方式的协议边界。
-- **[ZAL (ZeroLog Agent Language)](https://github.com/ZerologCH/zal)** — 面向智能体工作流的静态类型语言，含 IR、虚拟机以及 Cranelift JIT/AOT 后端。采用 BSL 1.1 源码可用许可（并非 OSI 开源）；每个版本在首次公开发布四年后转为 Apache 2.0（0.1.0：2030-11-07）。支持执行前的能力/副作用与 `Secret<T>` 泄漏检查、逐次调用的外部授权、`budget(..)` 预算作用域，以及追加写 JSONL 检查点（`JournalStore`）。嵌套工作流预算与内存预算为保留特性，尚未强制执行。[语言规范](https://github.com/ZerologCH/zal/blob/bc7b50d736746c9573632914a036ebcc36d4e492/SPEC.md)（固定于 bc7b50d，v0.4.0-dev，访问日期：2026-12-12）。
+- **[ZAL (ZeroLog Agent Language)](https://github.com/ZerologCH/zal)** — 面向智能体工作流的静态类型语言，在执行前检查声明的权限与副作用，采用BSL 1.1源码可用许可。 [语言规范](https://github.com/ZerologCH/zal/blob/bc7b50d736746c9573632914a036ebcc36d4e492/SPEC.md)
 
 #### 能力模块与研究范式
 
@@ -328,7 +328,7 @@ README 沿用论文的论证顺序，而不是把项目堆成一份与综述脱�
 - **[bulkhead](https://github.com/dooly6276/claude-bulkhead)** — 工具调用前置钩子，通过确定性的命令与进程归属检查，减少受支持的本地编程智能体会话之间的相互干扰，涵盖进程终止、端口占用和工作树变更。保护范围取决于宿主集成情况和可观测的进程状态；当相关状态不可获取时，部分检查会放行命令（fail open）。不调用 LLM、不联网，无第三方软件包依赖。[v0.3.4 守护规则说明](https://github.com/dooly6276/claude-bulkhead/blob/eb2af3f8b0ffabe71da36076d8e684a8c9872fd3/docs/guards/kill-guard.md)与[支持的智能体](https://github.com/dooly6276/claude-bulkhead/blob/eb2af3f8b0ffabe71da36076d8e684a8c9872fd3/docs/other-agents.md)（访问于 2026-11-12）。
 - **[House Party Protocol](https://github.com/rusharlabs/house-party-protocol)** — 面向编程智能体宿主的本地协调与证据工具，提供依赖波次规划、基于声明身份的审查闸门，以及与产物绑定的执行与审批记录。各项检查由宿主或操作者调用。[v2.13.2 波次规划实现](https://github.com/rusharlabs/house-party-protocol/blob/bc18e1b6fef6ed6753e0dc844a07954db0d631ae/hpp/workgraph.py)、[证据记录实现](https://github.com/rusharlabs/house-party-protocol/blob/bc18e1b6fef6ed6753e0dc844a07954db0d631ae/hpp/evidence.py)与[审批证明实现](https://github.com/rusharlabs/house-party-protocol/blob/bc18e1b6fef6ed6753e0dc844a07954db0d631ae/hpp/attest.py)（访问日期：2026-11-24）。
 - **[agent-human-trainer](https://github.com/khoap1220-hue/agent-human-trainer)** — 由宿主或 CLI 显式调用的离线检查工具（不自动安装 Git 钩子）：提供 14 类规则规范矛盾检查（`SPEC_CLASS_01..14`）、检测删测或清空相邻函数并返回判定结果的 Python AST 守卫，以及 DPO/SFT JSONL 导出器（不宣称训练增益）。AST 仅支持 Python；规范检查为正则/规则启发式，非通用语义验证；无 LLM、网络或第三方依赖。[检测实现](https://github.com/khoap1220-hue/agent-human-trainer/blob/15bed86764bfacbcb8140c847be3a6981937801e/agent_human_trainer/evaluator.py)、[导出器](https://github.com/khoap1220-hue/agent-human-trainer/blob/15bed86764bfacbcb8140c847be3a6981937801e/agent_human_trainer/dataset_exporter.py)与[单元测试](https://github.com/khoap1220-hue/agent-human-trainer/blob/15bed86764bfacbcb8140c847be3a6981937801e/tests/test_agent_human_trainer.py)（访问于 2026-12-09）。
-- **[Forgetless](https://github.com/pzzaworks/forgetless)** — 在 token 预算内选择上下文，可作为 Rust crate 或 HTTP 服务使用：按结构分块，在每个输入内按精确哈希去重，排序结合本地 embedding 相似度（通过 fastembed 使用量化的 all-MiniLM-L6-v2）与优先级、位置和时效启发式，并贪心装填至预算的 95%。token 使用 tiktoken cl100k_base 计数，对非 OpenAI 分词器只是近似；预算是尽力而为的目标而非严格上限：分节标题与分隔符、关键优先级块以及可选的本地模型改写不受预算约束。分块与去重有单元测试；排序与装填仅由端到端预算测试覆盖。[分块与去重](https://github.com/pzzaworks/forgetless/blob/7dec88c24731269cb767c7faab483232377d2803/src/processing/chunking/chunker.rs#L53-L78) · [排序](https://github.com/pzzaworks/forgetless/blob/7dec88c24731269cb767c7faab483232377d2803/src/builder.rs#L565-L695) · [预算装填](https://github.com/pzzaworks/forgetless/blob/7dec88c24731269cb767c7faab483232377d2803/src/builder.rs#L708-L755) · [token 计数](https://github.com/pzzaworks/forgetless/blob/7dec88c24731269cb767c7faab483232377d2803/src/processing/token.rs#L77-L90) · [分块测试](https://github.com/pzzaworks/forgetless/blob/7dec88c24731269cb767c7faab483232377d2803/src/processing/chunking/chunker.rs#L316) · [端到端预算测试](https://github.com/pzzaworks/forgetless/blob/7dec88c24731269cb767c7faab483232377d2803/src/builder.rs#L878)（crate 版本 0.1.3，固定于 7dec88c，访问于 2026-12-10）
+- **[Forgetless](https://github.com/pzzaworks/forgetless)** — 提供Rust库和HTTP服务，对输入分块、去重并排序，按目标token预算选择上下文。 [分块实现](https://github.com/pzzaworks/forgetless/blob/7dec88c24731269cb767c7faab483232377d2803/src/processing/chunking/chunker.rs#L53-L78)
 
 #### 评测基础设施
 
@@ -337,6 +337,7 @@ README 沿用论文的论证顺序，而不是把项目堆成一份与综述脱�
 - **[AgentCompass](https://arxiv.org/abs/2607.13705)** — 将基准、harness 与环境分开，以提高智能体评测的可复现性。
 - **[BrowserGym](https://github.com/ServiceNow/BrowserGym)** — 面向 Web 智能体研究的通用环境与评测层。
 - **[lm-evaluation-harness](https://github.com/EleutherAI/lm-evaluation-harness)** — 广泛使用的语言模型评测运行器，也是现代智能体 harness 评测在历史与命名上的参照。
+- **[Decision Model Leaderboard](https://github.com/huytieu/decision-model-leaderboard)** — 比较模型在工具路由、审批判断等单步决策任务上的表现，支持通过MCP查询候选模型。
 
 ---
 
@@ -400,7 +401,7 @@ README 沿用论文的论证顺序，而不是把项目堆成一份与综述脱�
 - **[HAL](https://arxiv.org/abs/2510.11977)** — 为智能体评测提供统一的执行与排行榜基础设施。
 - **[booking-truth](https://github.com/B0yko/booking-truth)** — 根据沙箱日历与 CRM 的状态评测预约智能体，分别注入写入已提交和未提交时的超时故障，以检验重试保护机制；真实服务适配器尚未经在线验证。
 - **[SurfaceLoom](https://github.com/LeonEvo1103/surfaceloom)** — 支持智能体通过本地 `stdio` 或回环 MCP（npm 已发布 `@surfaceloom/*`）运行已注册测试用例并读取报告，但不掌握裁决权；在由 Playwright 驱动的受控浏览器夹具中，用封闭工具调用账本与独立资源探针交叉核验工具审批（已完成 macOS 辅助功能夹具实测，Windows TypeScript 到 UIA 的在线验证仍待完成）。[README](https://github.com/LeonEvo1103/surfaceloom/blob/899b4cfb239622ce4c8afca43790a4885e0eda3b/README.md) · [能力与证据说明](https://github.com/LeonEvo1103/surfaceloom/blob/899b4cfb239622ce4c8afca43790a4885e0eda3b/docs/framework/capabilities.md)（v0.2.0-alpha.1，固定于 899b4cf，访问于 2026-12-11）
-- **[Do Agent Benchmarks Do What They Say?](https://arxiv.org/abs/2609.37315v2)** — 检查智能体基准的工具层：把每个工具面向智能体的描述写成可执行契约，并在基准自身代码上运行。可执行契约覆盖三个基准（tau2-bench、AgentDojo、MM-ToolSandbox）中的 31 个会修改状态的工具，另有 11 个合成玩具契约；MedAgentBench（3 个工具）为静态检查案例研究，没有适配器或契约。arXiv v2 报告七个工具缺陷实例和一个评测器特性；另外，固定版本的工件报告四个可作为主结果的基准/类别单元。这些是所研究四个基准内的发现，并非普遍缺陷率。[代码与契约](https://github.com/rohithreddybc/tool-contract-conformance/tree/72d4c88f2716f496a2f58afe97c7bcc12b335494) · [发现汇总表](https://github.com/rohithreddybc/tool-contract-conformance/blob/72d4c88f2716f496a2f58afe97c7bcc12b335494/paper/tables/table3_findings_totals.md) · [已验证发现](https://github.com/rohithreddybc/tool-contract-conformance/blob/72d4c88f2716f496a2f58afe97c7bcc12b335494/FINDINGS-VERIFIED.md)（arXiv v2，固定于 72d4c88，访问于 2026-12-19）
+- **[Do Agent Benchmarks Do What They Say?](https://arxiv.org/abs/2609.37315v2)** — 将工具描述转为可执行契约，检验三个基准中31个会改变状态的工具，另对MedAgentBench做静态检查。 [契约与代码](https://github.com/rohithreddybc/tool-contract-conformance/tree/72d4c88f2716f496a2f58afe97c7bcc12b335494)
 
 ### 任务环境
 
@@ -476,7 +477,7 @@ README 沿用论文的论证顺序，而不是把项目堆成一份与综述脱�
 - <u>ToolEmu</u>†: **"Identifying the Risks of LM Agents with an LM-Emulated Sandbox"**. *Ruan et al.* arXiv 2023. [[论文](https://arxiv.org/abs/2309.15817)]
 - <u>Ignore Previous Prompt</u>: **"Ignore Previous Prompt: Attack Techniques For Language Models"**. *Perez & Ribeiro.* NeurIPS ML Safety Workshop 2022. [[论文](https://arxiv.org/abs/2211.09527)]
 - <u>AgentFlow</u>†: **"Synthesizing Multi-Agent Harnesses for Vulnerability Discovery"**. *Liu et al.* arXiv 2026. [[论文](https://arxiv.org/abs/2604.20801)]
-- <u>LEASH</u>†: **"LEASH: Stay Safe in Agentic Robotics"**. *Zhu et al.* arXiv 2026. [[论文](https://arxiv.org/abs/2611.14115)]
+- <u>LEASH</u>†: **"LEASH: Stay Safe in Agentic Robotics"**. *Zhu et al.* arXiv 2026. [[论文](https://arxiv.org/abs/2611.14115)] [[代码](https://github.com/zhuqinfeng1999/LEASH)] 结合视觉上下文检查机器人任务与动作，在执行不可逆操作前再次审核。
 
 #### 评测与基准测试
 
@@ -609,8 +610,8 @@ README 沿用论文的论证顺序，而不是把项目堆成一份与综述脱�
 - <u>Agon</u>†: **"Agon: An Autonomous Large-Scale Omnidisciplinary Research System Built on Prompt Economy"**. *Sun et al.* arXiv 2026. [[论文](https://arxiv.org/abs/2606.24177)] [[代码](https://github.com/AutoResearch-Factory/Agon)]
 - <u>AgonAlpha</u>†: **"AgonAlpha: Autonomous Alpha Discovery via Prompt Economy and Scalable Agentic Search"**. *Ye et al.* arXiv 2026. [[论文](https://arxiv.org/abs/2608.11250)] [[代码](https://github.com/AutoResearch-Factory/AgonAlpha)]
 - <u>NeuroMAS</u>: **"NeuroMAS: Multi-Agent Systems as Neural Networks with Joint Reinforcement Learning"**. *Lu et al.* STAI-X 2026 (Paper Award Honorable Mention). [[论文](https://arxiv.org/abs/2605.16757)] [[代码](https://github.com/haoranlustat/NeuroMAS)]
-- <u>AutoNumerics</u>†: **"AutoNumerics: An Autonomous, PDE-Agnostic Multi-Agent Pipeline for Scientific Computing"**. *Du et al.* arXiv 2026. [[论文](https://arxiv.org/abs/2602.17607)] [[代码](https://github.com/Daviddjddu/Autonumerics)]
-- <u>OptimAI</u>†: **"OptimAI: Optimization from Natural Language Using LLM-Powered AI Agents"**. *Thind et al.* arXiv 2025. [[论文](https://arxiv.org/abs/2504.16918)]
+- <u>AutoNumerics</u>†: **"AutoNumerics: An Autonomous, PDE-Agnostic Multi-Agent Pipeline for Scientific Computing"**. *Du et al.* arXiv 2026. [[论文](https://arxiv.org/abs/2602.17607)] [[代码](https://github.com/Daviddjddu/Autonumerics)] 多个智能体协作生成偏微分方程求解器，并用残差检验结果。
+- <u>OptimAI</u>†: **"OptimAI: Optimization from Natural Language Using LLM-Powered AI Agents"**. *Thind et al.* arXiv 2025. [[论文](https://arxiv.org/abs/2504.16918v3)] 建模、规划和代码审查由不同角色承担，调试时用置信上界算法在方案间切换。
 
 #### 计算经济学
 
@@ -673,7 +674,7 @@ Meta-Harness通过候选harness代码、任务评测、执行轨迹与累积历�
 - <u>Harness Engineering (OpenAI)</u>: **"Harness engineering: leveraging Codex in an agent-first world"**. *Lopopolo.* OpenAI 博客，2026 年 2 月。[[博客](https://openai.com/index/harness-engineering/)]
 - <u>Self-Driving Codebases</u>: **"Towards self-driving codebases"**. *Lin.* Cursor 博客，2026 年 2 月。[[博客](https://cursor.com/blog/self-driving-codebases)]
 - <u>METR SWE-bench Analysis</u>: **"Many SWE-bench-Passing PRs Would Not Be Merged into Main"**. *Whitfill et al.* METR Notes，2026 年 3 月。[[报告](https://metr.org/notes/2026-03-10-many-swe-bench-passing-prs-would-not-be-merged-into-main/)]
-- <u>自有仓库试用评分</u>: **"Best AI agent for coding: test them on your own repo"**. *Orbi.* Orbi 博客，2026 年 11 月；评分脚本修订 2026-12-03（内嵌于文中），访问日期 2026-12-11。Orbi 团队的一方自有仓库试用：工作流代理指标（以人工账号评论作干预代理、合并时长含人工等待），非受控 agent 质量评分。[[文章](https://orbi.build/blog/best-ai-agent-for-coding/)]
+- <u>自有仓库试用评分</u>: **"Best AI agent for coding: test them on your own repo"**. *Orbi.* 2026年11月。团队以人工评论和合并用时等流程指标比较编程智能体，结果受人工等待时间影响。[[文章](https://orbi.build/blog/best-ai-agent-for-coding/)]
 - <u>Harness-Aware Training</u>†: **"Training Agents to Evolve with Their Harness: TaoLive Digital Avatar Agent Technical Report"**. *TaoLive AIGC LLM Team.* arXiv，2026 年 8 月。[[论文](https://arxiv.org/abs/2608.15763)]
 - <u>Agents SDK Evolution</u>: **"The Next Evolution of the Agents SDK"**. *OpenAI.* 2026 年 4 月。[[文章](https://openai.com/index/the-next-evolution-of-the-agents-sdk/)]
 - <u>Copilot Harness Architecture</u>: **"Agent Harnesses: The Secret Sauce Behind GitHub Copilot in VS Code"**. *Visual Studio Code Team.* 2026 年 5 月。[[文章](https://code.visualstudio.com/blogs/2026/05/15/agent-harnesses-github-copilot-vscode/)]
