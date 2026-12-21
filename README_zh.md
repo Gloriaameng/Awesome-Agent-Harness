@@ -231,6 +231,7 @@ README 沿用论文的论证顺序，而不是把项目堆成一份与综述脱�
 - **[Sage](https://github.com/ZHangZHengEric/Sage)** — 有状态的智能体运行时，支持工具与 MCP；独立的 Runner–Evaluator–Tuner 流程保留候选包版本与评测证据，由用户明确选择采用。[RSI 文档](https://github.com/ZHangZHengEric/Sage/blob/6904e83a3ade66d928fcc7b26f534c41d1ffd8f9/docs/en/applications/RSI.md)区分通用运行时的 MCP 支持与 Desktop RSI：后者支持 simple 类型 Agent 和原生工具，MCP 仅限显式配置的 stdio 隔离测试夹具（访问日期：2026-11-06）。
 - **[theloop](https://github.com/paveler/theloop)** — 无状态的 HTTP 智能体循环引擎：每次运行请求都携带模型、密钥、历史、工具和限制，而历史、审批和计费保留在调用方后端；写操作工具只返回延迟执行的意图，不直接执行变更。
 - **[harness9](https://github.com/ZhangShenao/harness9)** — 可嵌入应用的Go SDK，支持自定义工具和类型化事件，跨次运行所需的对话历史由宿主应用传入。 [SDK设计](https://github.com/ZhangShenao/harness9/blob/1bac488b23575d40ebf154236bd75b752e18ea7d/docs/apache-readiness/sdk-design.md)
+- **[Astreus](https://github.com/astreus-ai/astreus)** — 用TypeScript实现的智能体运行时，按依赖关系调度工作流节点，支持设置单个节点的超时时间和并发上限。 [图执行逻辑](https://github.com/astreus-ai/astreus/blob/ae12b72b3179922064f7875702c9703bebbc1f8c/src/graph/index.ts#L600-L871)
 
 #### 持久型、上层编排型、操作系统与运维型 Harness
 
