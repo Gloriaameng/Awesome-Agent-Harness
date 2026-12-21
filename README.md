@@ -299,6 +299,7 @@ These systems remain in the index while their public architecture, maturity, or 
 - **[RobotUse](https://github.com/robotuse-team/RobotUse)** — A robot agent harness combining visual target and pose selection, subagent-local interaction histories, and persistent playbooks for learning from execution, with geometry, motion planning, and control handled by the backend. [Paper](https://arxiv.org/abs/2610.04929) · [Project](https://robotuse-team.github.io/)
 - **[CheetahClaws](https://github.com/SAIL-Research-Lab/cheetahclaws)** — A research harness for system-level scaling around fixed models, including orchestration, tools, context, and parallel work. [Paper](https://arxiv.org/abs/2605.26112)
 - **[DataFlow-Harness](https://github.com/OpenDCAI/DataFlow-WebUI)** — A data-centric harness for composing, running, and evaluating agentic data workflows. [Paper](https://arxiv.org/abs/2607.16617)
+- **[AION](https://github.com/ztxtech/aion)** — A time-series research harness that pairs Magpie project hooks and Orca worker/reviewer dispatch with on-demand checks for forecast origins, shared evaluation samples, leakage and scope. [Paper](https://arxiv.org/abs/2605.25045) · [Project](https://ztxtech.github.io/aion/) ([v2.0.0](https://github.com/ztxtech/aion/releases/tag/v2.0.0), pinned at 3169b07, accessed 2026-12-16)
 
 #### Durable execution, protocols, and sandbox substrates
 
