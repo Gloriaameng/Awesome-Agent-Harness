@@ -409,6 +409,7 @@ README 沿用论文的论证顺序，而不是把项目堆成一份与综述脱�
 - **[booking-truth](https://github.com/B0yko/booking-truth)** — 根据沙箱日历与 CRM 的状态评测预约智能体，分别注入写入已提交和未提交时的超时故障，以检验重试保护机制；真实服务适配器尚未经在线验证。
 - **[SurfaceLoom](https://github.com/LeonEvo1103/surfaceloom)** — 支持智能体通过本地 `stdio` 或回环 MCP（npm 已发布 `@surfaceloom/*`）运行已注册测试用例并读取报告，但不掌握裁决权；在由 Playwright 驱动的受控浏览器夹具中，用封闭工具调用账本与独立资源探针交叉核验工具审批（已完成 macOS 辅助功能夹具实测，Windows TypeScript 到 UIA 的在线验证仍待完成）。[README](https://github.com/LeonEvo1103/surfaceloom/blob/899b4cfb239622ce4c8afca43790a4885e0eda3b/README.md) · [能力与证据说明](https://github.com/LeonEvo1103/surfaceloom/blob/899b4cfb239622ce4c8afca43790a4885e0eda3b/docs/framework/capabilities.md)（v0.2.0-alpha.1，固定于 899b4cf，访问于 2026-12-11）
 - **[Do Agent Benchmarks Do What They Say?](https://arxiv.org/abs/2609.37315v2)** — 将工具描述转为可执行契约，检验三个基准中31个会改变状态的工具，另对MedAgentBench做静态检查。 [契约与代码](https://github.com/rohithreddybc/tool-contract-conformance/tree/72d4c88f2716f496a2f58afe97c7bcc12b335494)
+- **[LEEVAR Battery](https://github.com/forevercrab321-svg/leevar-battery)** — 用本地或托管的评审模型为智能体交互记录评分，证据不足的测试项不计入总分。 [命令行指南](https://github.com/forevercrab321-svg/leevar-battery/blob/2d1bb517f2993ea372821c2f45af6528d4f95ae2/README.md)
 
 ### 任务环境
 
