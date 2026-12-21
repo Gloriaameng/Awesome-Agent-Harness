@@ -263,6 +263,7 @@ README 沿用论文的论证顺序，而不是把项目堆成一份与综述脱�
 - **[OpenAI dots](https://openai.com/index/introducing-dots/)** — 持续在线的个人智能体，具有独立的云端计算机与浏览器、插件、持久记忆与笔记、定时和主动任务、本地与 Codex 云端操作、自定义规则、自动审查和审批机制。
 - **[Grok Bot](https://x.ai/news/introducing-grok-bot)** — 运行在持久云端计算机上的智能体，提供浏览器、终端、应用、并行机器人、机器人间协作、负责人层级和“演示转例行任务”能力；[企业版控制](https://x.ai/news/grok-bot-for-enterprise)进一步提供隔离、访问控制、网络限制与审计治理。
 - **[OpenJarvis](https://github.com/open-jarvis/OpenJarvis)** — 本地优先、在设备端运行的个人智能体技术栈，具有类型化运行时原语、多种智能体循环、工具与 MCP、沙箱、多种记忆后端、定时操作、完整轨迹、轨迹驱动的路由，以及准确率、延迟、能耗和成本联合评测。[论文](https://arxiv.org/abs/2605.17172)
+- **[Ruvo](https://github.com/nri99/ruvo)** — 基于llama.cpp的本地优先个人智能体，在发邮件、预订等操作前请求批准，并重跑已学任务以检查行为退化。 [架构](https://github.com/nri99/ruvo/blob/300cb80c53df88d19d7d28d09e8ba12744f79c3e/docs/architecture.md)
 
 #### 办公与个人智能体观察名单
 

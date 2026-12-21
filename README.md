@@ -263,6 +263,7 @@ The four featured systems above are joined by ten coding harnesses in the compar
 - **[OpenAI dots](https://openai.com/index/introducing-dots/)** — Always-on personal agents with a dedicated cloud computer and browser, plugins, persistent memory and notes, scheduled and proactive work, local and Codex-cloud actions, custom rules, auto-review, and approvals.
 - **[Grok Bot](https://x.ai/news/introducing-grok-bot)** — A persistent cloud-computer agent with browser, terminal, apps, parallel bots, bot-to-bot coordination, chief-of-staff hierarchies, and demonstration-to-routine learning; [enterprise controls](https://x.ai/news/grok-bot-for-enterprise) add isolation, access, network, and audit governance.
 - **[OpenJarvis](https://github.com/open-jarvis/OpenJarvis)** — A local-first, on-device personal-agent stack with typed runtime primitives, multiple agent loops, tools and MCP, sandboxing, several memory backends, scheduled operatives, full traces, trace-driven routing, and joint accuracy, latency, energy, and cost evaluation. [Paper](https://arxiv.org/abs/2605.17172)
+- **[Ruvo](https://github.com/nri99/ruvo)** — A local-first personal agent built on llama.cpp that asks for approval before actions such as sending email or booking and reruns learned tasks to check for regressions. [Architecture](https://github.com/nri99/ruvo/blob/300cb80c53df88d19d7d28d09e8ba12744f79c3e/docs/architecture.md)
 
 #### Workplace and personal-agent watchlist
 
