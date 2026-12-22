@@ -252,6 +252,7 @@ README 沿用论文的论证顺序，而不是把项目堆成一份与综述脱�
 - **[Horon](https://github.com/Dataojitori/horon)** — 将本地记忆图谱接入编程智能体的生命周期钩子，在支持的宿主中触发提醒或在工具调用前执行检查。 [配置指南](https://github.com/Dataojitori/horon/blob/99ae275e37b17977368e70a02809823c1fa4ca0e/.agents/skills/horon-circuit/SKILL.md)
 - **[PzzaCode](https://github.com/pzzaworks/pzza-code)** — 用独立的tmux会话运行编程智能体，为每个任务创建Git工作树，并集中展示各命令行工具发出的审批请求。 [会话创建](https://github.com/pzzaworks/pzza-code/blob/c5af34c33aaff861cce3ac6b056ec32995559b10/server/lib/session-create.js#L96)
 - **[COG Second Brain](https://github.com/huytieu/COG-second-brain)** — 将由Git管理的Obsidian笔记库用作编程智能体的长期记忆，可选用只读智能体复核任务结果。 [复核流程](https://github.com/huytieu/COG-second-brain/blob/e4ad25dd4dafae9aa42a10e4279b16482b00ca69/.claude/skills/closed-loop/SKILL.md)
+- **[Superagent](https://github.com/pungme/superagent-desktop)** — 基于MIT许可的桌面应用（macOS；Windows版处于测试阶段），构建在现有编程智能体（Claude Code、Codex、Antigravity CLI）之上：由一个Conductor对话把任务拆分给多个并行的智能体会话，每个会话使用独立的Git工作树和分支，把智能体的问题转给用户，并让智能体在内置浏览器中检查自己的结果。 [Conductor](https://github.com/pungme/superagent-desktop/blob/f1fb891fd9aa22e756eaa86849d084e4c86bbcb9/README.md#conductor-one-chat-runs-the-whole-project) · [工作树创建](https://github.com/pungme/superagent-desktop/blob/f1fb891fd9aa22e756eaa86849d084e4c86bbcb9/app/src/main/files.ts#L596-L605)（固定于f1fb891，访问于2026-12-22）
 
 #### 办公与个人智能体 Harness
 
