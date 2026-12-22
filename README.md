@@ -278,6 +278,7 @@ These systems remain in the index while their public architecture, maturity, or 
 - **[nanoMuse](https://github.com/nano-muse/nanoMuse)** — A new open personal agent spanning phones and desktops with scheduled goals, editable memory, and risk gates; parts of the system build on DeepSeek Harness and OpenMinis. [Paper](https://arxiv.org/abs/2610.08699)
 - **[Nova Personal Agent](https://github.com/deepnovacore/NovaPersonalAgent)** — A personal-agent runtime with persistent tasks, delegated executors, evidence-based completion checks, and explicit user takeover. [Tasks](https://github.com/deepnovacore/NovaPersonalAgent/blob/944644c790a96902ad20b15a622b82a4e9e0faa9/docs/en/tasks.md) · [Security](https://github.com/deepnovacore/NovaPersonalAgent/blob/944644c790a96902ad20b15a622b82a4e9e0faa9/docs/en/security.md) (pinned at 944644c, accessed 2026-12-03)
 - **[Qwen Book](https://www.alibabacloud.com/blog/603599)** — An early “OS as harness” workplace device combining model, operating system, apps, cloud, context, memory, execution, and governance; detailed component evidence is still limited.
+- **[Orkas](https://github.com/Orkas-AI/Orkas)** — Local-first desktop multi-agent workspace coordinating a Commander, specialist agents and external CLI agents with persistent project context and scoped memory; remote model providers can still receive task inputs.
 
 #### Extended catalog
 
@@ -307,6 +308,7 @@ These systems remain in the index while their public architecture, maturity, or 
 - **[CheetahClaws](https://github.com/SAIL-Research-Lab/cheetahclaws)** — A research harness for system-level scaling around fixed models, including orchestration, tools, context, and parallel work. [Paper](https://arxiv.org/abs/2605.26112)
 - **[DataFlow-Harness](https://github.com/OpenDCAI/DataFlow-WebUI)** — A data-centric harness for composing, running, and evaluating agentic data workflows. [Paper](https://arxiv.org/abs/2607.16617)
 - **[AION](https://github.com/ztxtech/aion)** — Coordinates workers and reviewers for time-series research and checks forecast windows for temporal leakage. [Paper](https://arxiv.org/abs/2605.25045)
+- **[TheoremOS](https://github.com/HuggingMath/theorem-os-harness)** — Modular Lean 4 research harness that separates proof-search coordination from independent host-side verification of the frozen original goal. [Architecture](https://github.com/HuggingMath/theorem-os-harness/blob/main/docs/solver-modules.md)
 
 #### Durable execution, protocols, and sandbox substrates
 
@@ -413,6 +415,8 @@ Environment drift, task ambiguity and harness coupling can complicate attributio
 - **[SurfaceLoom](https://github.com/LeonEvo1103/surfaceloom)** — Lets agents trigger registered test Cases over `stdio` or loopback MCP (`@surfaceloom/*` on npm) and read reports without holding verdict authority, checking tool approvals in a controlled browser fixture over Playwright against a closed tool-call ledger and independent resource probe (with macOS Accessibility fixture proof; Windows TypeScript-to-UIA live proof remains pending). [README](https://github.com/LeonEvo1103/surfaceloom/blob/899b4cfb239622ce4c8afca43790a4885e0eda3b/README.md) · [Capabilities](https://github.com/LeonEvo1103/surfaceloom/blob/899b4cfb239622ce4c8afca43790a4885e0eda3b/docs/framework/capabilities.md) (v0.2.0-alpha.1, pinned at 899b4cf, accessed 2026-12-11)
 - **[Do Agent Benchmarks Do What They Say?](https://arxiv.org/abs/2609.37315v2)** — Tests 31 state-changing tools across three benchmarks against executable contracts derived from their descriptions, with a separate static inspection of MedAgentBench. [Contracts and code](https://github.com/rohithreddybc/tool-contract-conformance/tree/72d4c88f2716f496a2f58afe97c7bcc12b335494)
 - **[LEEVAR Battery](https://github.com/forevercrab321-svg/leevar-battery)** — A CLI that scores recorded agent transcripts with a local or hosted judge model and excludes tests without enough evidence from the score. [CLI guide](https://github.com/forevercrab321-svg/leevar-battery/blob/2d1bb517f2993ea372821c2f45af6528d4f95ae2/README.md)
+- **[ARQUÍA-EVAL-001](https://github.com/argensite/arquia-eval-001)** — Offline Python evaluation of temporal authority revocation and late effect receipts with deliberately faulty negative controls. [Temporal authority suite](https://github.com/argensite/arquia-eval-001/blob/main/TEMPORAL_AUTHORITY.md) (project-maintained test infrastructure)
+- **[Terminal-Bench v4.1.0 resource-settings census](https://sapien1.com/research/terminal-bench-resource-settings)** — Sapien1's analysis of declared CPU, memory, storage and accelerator settings for the release's 66 tasks; does not measure resource consumption. [Methods](https://sapien1.com/research/terminal-bench-resource-settings/methods.md) · [Terminal-Bench source](https://github.com/harbor-framework/terminal-bench/commit/4070d6cef56a7d20cb5dc98d5e10ada88a6b9440) · [Harbor resolver](https://github.com/harbor-framework/harbor/blob/ec6aeab7fe0eb51df52b4e72c524daf5ea9cc5f4/src/harbor/models/task/verifier_mode.py)
 
 ### Task environments
 
@@ -426,6 +430,7 @@ These benchmarks ask **what tasks an agent can complete**. Harness studies use t
 - **[GAIA](https://arxiv.org/abs/2311.12983)** — General-assistant questions that require reasoning, tools, and multiple modalities.
 - **[SWE-bench](https://github.com/swe-bench/SWE-bench)** — Real GitHub issues resolved against executable repositories.
 - **[EC2-Bench](https://github.com/OpenBMB/EC2-Bench)** — OpenClaw workspace tasks run by an edge model that can call a cloud model; compares who controls cloud invocation (external router vs. edge agent) on completion, cost, and privacy exposure. [Paper](https://arxiv.org/abs/2610.17816)
+- **[CADground](https://github.com/flatlogic/cadground)** — Interactive 3D scan task environment exposing camera navigation, geometry measurement and CAD editing to external agents through MCP, with results inspectable against the source scan. [Architecture](https://github.com/flatlogic/cadground/blob/7f78abd58c1ea8ea3c2f06d1faa886dfcb71e9c0/README.md#how-the-3d-agent-harness-works)
 
 ---
 
@@ -513,6 +518,8 @@ The hardest harness problems appear where execution, context, state, permissions
 - <u>PentestJudge</u>†: **"PentestJudge: Judging Agent Behavior Against Operational Requirements"**. *Caldwell et al.* arXiv 2025. [[Paper](https://arxiv.org/abs/2508.02921)]
 - <u>PerspectiveGap</u>†: **"PerspectiveGap: A Benchmark for Multi-Agent Orchestration Prompting"**. *Sun et al.* arXiv 2026. [[Paper](https://arxiv.org/abs/2606.08878)] [[Code](https://github.com/WhymustIhaveaname/PerspectiveGap)]
 - <u>TraceDance</u>†: **"TraceDance: An Automated System for Building Agent Behavior Benchmarks from Real-World Agent Deployment Traces"**. *Min et al.* arXiv 2026. [[Paper](https://arxiv.org/abs/2609.33295)] [[Project](https://zhishanq.github.io/TraceDance/)]
+- <u>Rethinking Verification</u>†: **"Rethinking Verification in Agent Harnesses"**. *Zhang et al.* arXiv 2026. [[Paper](https://arxiv.org/abs/2610.34577)] — Compares lifecycle verification designs, including independent review, across coding models and evaluates visual artifacts.
+- <u>Harness Self-Improvement on ARC-AGI-3</u>†: **"Can LLMs Improve Their Own Harness? A Controlled Study on ARC-AGI-3"**. *Lehmann and Vahdati.* arXiv 2026. [[Paper](https://arxiv.org/abs/2610.30499)] — Tests autonomous harness construction and revision on development games, with separate held-out games to assess generalization and retention.
   - Constructs behavior-specific benchmarks from deployment traces and scores an LLM's next turn in a fixed recorded harness context, without executing its actions or replaying the environment.
 - <u>WildClawBench</u>†: **"WildClawBench: A Benchmark for Real-World, Long-Horizon Agent Evaluation"**. *Ding et al.* arXiv 2026. [[Paper](https://arxiv.org/abs/2605.10912)]
 - <u>HarnessAudit-Bench</u>†: **"Auditing Agent Harness Safety"**. *Liu et al.* arXiv 2026. [[Paper](https://arxiv.org/abs/2605.14271)]
@@ -636,6 +643,7 @@ Illustrative coordination patterns expose different identity, authority, state-c
 - <u>Policy-First</u>†: **"Guardrails as Infrastructure: Policy-First Control for Tool-Orchestrated Workflows"**. *Sigdel & Baral.* arXiv 2026. [[Paper](https://arxiv.org/abs/2603.18059)]
 - <u>Strong-Weak Collaboration</u>: **"An Empirical Study on Strong-Weak Model Collaboration for Repo-level Code Generation"**. *Gandhi et al.* EMNLP 2025. [[Paper](https://aclanthology.org/2025.emnlp-main.1043/)] [[Code](https://github.com/shubhamrgandhi/codegen-strong-weak-collab)]
 - <u>AgentPProf</u>: **"AgentPProf: Semantic Profiler for AI Agents"**. *Zheng et al.* AgenticOS @ SOSP 2026. [[Paper](https://os-for-agent.github.io/papers/AgenticOS_SOSP_2026_paper_27.pdf)] [[Code](https://github.com/eunomia-bpf/agentsight)] Converts agent traces into pprof profiles to attribute resource use to tasks.
+- <u>HarnessMM</u>†: **"HarnessMinusMinus: A Technical Report on Efficient Agent Harnesses"**. *Jiang et al.* arXiv 2026. [[Paper](https://arxiv.org/abs/2610.32813)] — Uses guarded executable decision graphs to reuse settled tool decisions across transitions and reduce redundant model callbacks.
 
 ---
 
@@ -647,7 +655,7 @@ Illustrative coordination patterns expose different identity, authority, state-c
 
 The reported Meta-Harness optimization loop uses candidate harness code, task evaluation, execution traces and accumulated history to inform later proposals. It illustrates harness-level optimization rather than weight updates or unrestricted recursive improvement; no numerical performance claim is made.
 
-- <u>AutoRef</u>†: **"AutoRef: Harness Optimization for Agentic Multi-Reference Image Generation"**. *Oshima et al.* ICLR 2027. [[Paper](https://arxiv.org/abs/2609.35530)] [[Code](https://github.com/KuOnoda/AutoRef)]
+- <u>AutoRef</u>†: **"AutoRef: Harness Optimization for Agentic Multi-Reference Image Generation"**. *Oshima et al.* ICLR 2027 (venue reported by the authors; arXiv version linked). [[Paper](https://arxiv.org/abs/2609.35530)] [[Code](https://github.com/KuOnoda/AutoRef)]
 - <u>Harness Engineering for Language Agents</u>†: **"Harness Engineering for Language Agents: The Harness Layer as Control, Agency, and Runtime"**. *He et al.* Preprints 2026. [[Paper](https://doi.org/10.20944/preprints202603.1756.v2)]
 - <u>DeepAgent</u>†: **"Deepagent: A general reasoning agent with scalable toolsets"**. *Li et al.* arXiv 2025. [[Paper](https://arxiv.org/abs/2510.21618)]
 - <u>Natural-Language Harnesses</u>†: **"Natural-Language Agent Harnesses"**. *Pan et al.* arXiv 2026. [[Paper](https://arxiv.org/abs/2603.25723)]
@@ -658,6 +666,11 @@ The reported Meta-Harness optimization loop uses candidate harness code, task ev
 - <u>Scaling the Harness</u>†: **"From Model Scaling to System Scaling: Scaling the Harness in Agentic AI"**. *Gu.* arXiv 2026. [[Paper](https://arxiv.org/abs/2605.26112)] [[Code](https://github.com/SAIL-Research-Lab/cheetahclaws)]
 - <u>HarnessX</u>†: **"HarnessX: A Composable, Adaptive, and Evolvable Agent Harness Foundry"**. *Chen et al.* arXiv 2026. [[Paper](https://arxiv.org/abs/2606.14249)]
 - <u>DataFlow-Harness</u>†: **"DataFlow-Harness: A Grounded Code-Agent Platform for Constructing Editable LLM Data Pipelines"**. *He et al.* arXiv 2026. [[Paper](https://arxiv.org/abs/2607.16617)] [[Code](https://github.com/OpenDCAI/DataFlow-WebUI)]
+- <u>Harness Engineering Anatomy</u>†: **"Harness Engineering: Anatomy, Architecture, and Evolution of Coding Agents -- A Source-Code Study of Eleven Systems"**. *Barbaste et al.* arXiv 2026. [[Paper](https://arxiv.org/abs/2609.00006)] — Analyzes source code across eleven coding harnesses and one meta-harness, mapping recurring subsystems, patterns and architectural changes.
+- <u>Self-Evolving Agent Harness</u>†: **"Self-Evolving Agent Harness"**. *Wei et al.* arXiv 2026. [[Paper](https://arxiv.org/abs/2610.18813)] [[Code](https://github.com/zgcagi/Harness-RSI)] — Formalizes persistent harness revision with separate proposal and admission mechanisms and conditional generalization and retention bounds.
+- <u>Harness²</u>†: **"Harness^2: Recursive Agent Harnessing for an Open World"**. *Xu et al.* arXiv 2026. [[Paper](https://arxiv.org/abs/2610.14224)] [[Code](https://github.com/google-research/harness2)] — Uses contrastive probing to refine task-specific harnesses without ground-truth verifiers and carries experience into later tasks.
+- <u>Object-Oriented Harness</u>†: **"Object-Oriented Harness: Evolving Agent Harnesses through Object-Oriented Design"**. *Li et al.* arXiv 2026. [[Paper](https://arxiv.org/abs/2610.28380)] — Evolves specialized executable harness classes through inheritance and routes tasks to selected classes at inference time.
+- <u>Harness Scaling</u>†: **"Harness Scaling for Generalizable Agentic Reinforcement Learning"**. *Bai et al.* arXiv 2026. [[Paper](https://arxiv.org/abs/2610.29458)] — Trains agentic RL under structured white-box harness variation to study transfer to unseen configurations and external black-box harnesses.
 
 ### Related Surveys
 

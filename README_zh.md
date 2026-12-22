@@ -278,6 +278,7 @@ README 沿用论文的论证顺序，而不是把项目堆成一份与综述脱�
 - **[nanoMuse](https://github.com/nano-muse/nanoMuse)** — 跨手机和桌面的新开源个人智能体，提供定时目标、可编辑记忆与风险门控；系统部分基于 DeepSeek Harness 和 OpenMinis。[论文](https://arxiv.org/abs/2610.08699)
 - **[Nova Personal Agent](https://github.com/deepnovacore/NovaPersonalAgent)** — 个人智能体运行时，具备持久化任务、执行器委派、基于证据的完成校验和显式的用户接管。[任务](https://github.com/deepnovacore/NovaPersonalAgent/blob/944644c790a96902ad20b15a622b82a4e9e0faa9/docs/zh-CN/tasks.md) · [安全](https://github.com/deepnovacore/NovaPersonalAgent/blob/944644c790a96902ad20b15a622b82a4e9e0faa9/docs/zh-CN/security.md)（固定于 944644c，访问于 2026-12-03）
 - **[Qwen Book](https://www.alibabacloud.com/blog/603599)** — 早期采用“操作系统即 harness”思路的办公设备，将模型、操作系统、应用、云端服务、上下文、记忆、执行与治理组合在一起；目前组件级公开证据仍然有限。
+- **[Orkas](https://github.com/Orkas-AI/Orkas)** — 本地优先的桌面多智能体工作区，由Commander协调专用智能体与外部CLI智能体，支持持久化项目上下文和分域记忆；使用远程模型时仍可能向服务方发送任务输入。
 
 #### 扩展目录
 
@@ -307,6 +308,7 @@ README 沿用论文的论证顺序，而不是把项目堆成一份与综述脱�
 - **[CheetahClaws](https://github.com/SAIL-Research-Lab/cheetahclaws)** — 研究固定模型条件下系统级扩展的 harness，涵盖编排、工具、上下文与并行工作。[论文](https://arxiv.org/abs/2605.26112)
 - **[DataFlow-Harness](https://github.com/OpenDCAI/DataFlow-WebUI)** — 以数据为中心的 harness，用于组合、运行和评测智能体数据工作流。[论文](https://arxiv.org/abs/2607.16617)
 - **[AION](https://github.com/ztxtech/aion)** — 为时间序列研究分配执行和复核任务，检查预测窗口是否引入未来信息。 [论文](https://arxiv.org/abs/2605.25045)
+- **[TheoremOS](https://github.com/HuggingMath/theorem-os-harness)** — 面向Lean 4数学证明的模块化研究harness，将证明搜索与独立的宿主侧原始目标验证分开。[架构说明](https://github.com/HuggingMath/theorem-os-harness/blob/main/docs/solver-modules.md)
 
 #### 持久执行、协议与沙箱基础设施
 
@@ -413,6 +415,8 @@ README 沿用论文的论证顺序，而不是把项目堆成一份与综述脱�
 - **[SurfaceLoom](https://github.com/LeonEvo1103/surfaceloom)** — 支持智能体通过本地 `stdio` 或回环 MCP（npm 已发布 `@surfaceloom/*`）运行已注册测试用例并读取报告，但不掌握裁决权；在由 Playwright 驱动的受控浏览器夹具中，用封闭工具调用账本与独立资源探针交叉核验工具审批（已完成 macOS 辅助功能夹具实测，Windows TypeScript 到 UIA 的在线验证仍待完成）。[README](https://github.com/LeonEvo1103/surfaceloom/blob/899b4cfb239622ce4c8afca43790a4885e0eda3b/README.md) · [能力与证据说明](https://github.com/LeonEvo1103/surfaceloom/blob/899b4cfb239622ce4c8afca43790a4885e0eda3b/docs/framework/capabilities.md)（v0.2.0-alpha.1，固定于 899b4cf，访问于 2026-12-11）
 - **[Do Agent Benchmarks Do What They Say?](https://arxiv.org/abs/2609.37315v2)** — 将工具描述转为可执行契约，检验三个基准中31个会改变状态的工具，另对MedAgentBench做静态检查。 [契约与代码](https://github.com/rohithreddybc/tool-contract-conformance/tree/72d4c88f2716f496a2f58afe97c7bcc12b335494)
 - **[LEEVAR Battery](https://github.com/forevercrab321-svg/leevar-battery)** — 用本地或托管的评审模型为智能体交互记录评分，证据不足的测试项不计入总分。 [命令行指南](https://github.com/forevercrab321-svg/leevar-battery/blob/2d1bb517f2993ea372821c2f45af6528d4f95ae2/README.md)
+- **[ARQUÍA-EVAL-001](https://github.com/argensite/arquia-eval-001)** — 对权限撤销与延迟返回的操作回执进行离线Python评测，包含刻意引入错误的负对照。[时序权限测试套件](https://github.com/argensite/arquia-eval-001/blob/main/TEMPORAL_AUTHORITY.md)（项目方维护的评测基础设施）
+- **[Terminal-Bench v4.1.0资源配置统计](https://sapien1.com/research/terminal-bench-resource-settings)** — Sapien1对该版本66项任务声明的CPU、内存、存储及加速器配置的统计分析，不涉及实际资源消耗测量。[方法](https://sapien1.com/research/terminal-bench-resource-settings/methods.md) · [Terminal-Bench源代码](https://github.com/harbor-framework/terminal-bench/commit/4070d6cef56a7d20cb5dc98d5e10ada88a6b9440) · [Harbor配置解析](https://github.com/harbor-framework/harbor/blob/ec6aeab7fe0eb51df52b4e72c524daf5ea9cc5f4/src/harbor/models/task/verifier_mode.py)
 
 ### 任务环境
 
@@ -426,6 +430,7 @@ README 沿用论文的论证顺序，而不是把项目堆成一份与综述脱�
 - **[GAIA](https://arxiv.org/abs/2311.12983)** — 需要推理、工具使用与多模态信息的通用助手问题集。
 - **[SWE-bench](https://github.com/swe-bench/SWE-bench)** — 要求智能体在可执行代码仓库中解决真实 GitHub 问题。
 - **[EC2-Bench](https://github.com/OpenBMB/EC2-Bench)** — 由可调用云端模型的端侧模型执行 OpenClaw 工作区任务，比较由外部路由器或端侧智能体控制云端调用时的任务完成情况、成本与隐私暴露。[论文](https://arxiv.org/abs/2610.17816)
+- **[CADground](https://github.com/flatlogic/cadground)** — 面向外部智能体的交互式三维扫描任务环境，通过MCP提供相机导航、几何测量及CAD编辑工具，支持对照原始扫描数据检查结果。[架构说明](https://github.com/flatlogic/cadground/blob/7f78abd58c1ea8ea3c2f06d1faa886dfcb71e9c0/README.md#how-the-3d-agent-harness-works)
 
 ---
 
@@ -513,6 +518,8 @@ README 沿用论文的论证顺序，而不是把项目堆成一份与综述脱�
 - <u>PentestJudge</u>†: **"PentestJudge: Judging Agent Behavior Against Operational Requirements"**. *Caldwell et al.* arXiv 2025. [[论文](https://arxiv.org/abs/2508.02921)]
 - <u>PerspectiveGap</u>†: **"PerspectiveGap: A Benchmark for Multi-Agent Orchestration Prompting"**. *Sun et al.* arXiv 2026. [[论文](https://arxiv.org/abs/2606.08878)] [[代码](https://github.com/WhymustIhaveaname/PerspectiveGap)]
 - <u>TraceDance</u>†: **"TraceDance: An Automated System for Building Agent Behavior Benchmarks from Real-World Agent Deployment Traces"**. *Min et al.* arXiv 2026. [[论文](https://arxiv.org/abs/2609.33295)] [[项目](https://zhishanq.github.io/TraceDance/)]
+- <u>Rethinking Verification</u>†: **"Rethinking Verification in Agent Harnesses"**. *Zhang et al.* arXiv 2026. [[论文](https://arxiv.org/abs/2610.34577)] — 在编程模型上比较不同生命周期阶段的验证设计，包括独立复核，并评测视觉产物。
+- <u>Harness Self-Improvement on ARC-AGI-3</u>†: **"Can LLMs Improve Their Own Harness? A Controlled Study on ARC-AGI-3"**. *Lehmann and Vahdati.* arXiv 2026. [[论文](https://arxiv.org/abs/2610.30499)] — 考察模型自主构建和修改harness的能力，以独立留出的游戏评估泛化及原有能力保留情况。
   - 从部署轨迹构建特定行为的评测集，在固定的已记录 harness 上下文中评估模型的下一轮输出，不执行其动作，也不重放环境。
 - <u>WildClawBench</u>†: **"WildClawBench: A Benchmark for Real-World, Long-Horizon Agent Evaluation"**. *Ding et al.* arXiv 2026. [[论文](https://arxiv.org/abs/2605.10912)]
 - <u>HarnessAudit-Bench</u>†: **"Auditing Agent Harness Safety"**. *Liu et al.* arXiv 2026. [[论文](https://arxiv.org/abs/2605.14271)]
@@ -637,6 +644,7 @@ README 沿用论文的论证顺序，而不是把项目堆成一份与综述脱�
 - <u>Policy-First</u>†: **"Guardrails as Infrastructure: Policy-First Control for Tool-Orchestrated Workflows"**. *Sigdel & Baral.* arXiv 2026. [[论文](https://arxiv.org/abs/2603.18059)]
 - <u>Strong-Weak Collaboration</u>: **"An Empirical Study on Strong-Weak Model Collaboration for Repo-level Code Generation"**. *Gandhi et al.* EMNLP 2025. [[论文](https://aclanthology.org/2025.emnlp-main.1043/)] [[代码](https://github.com/shubhamrgandhi/codegen-strong-weak-collab)]
 - <u>AgentPProf</u>: **"AgentPProf: Semantic Profiler for AI Agents"**. *Zheng et al.* AgenticOS @ SOSP 2026. [[论文](https://os-for-agent.github.io/papers/AgenticOS_SOSP_2026_paper_27.pdf)] [[代码](https://github.com/eunomia-bpf/agentsight)] 将智能体轨迹转为pprof性能剖析数据，按任务追踪资源消耗。
+- <u>HarnessMM</u>†: **"HarnessMinusMinus: A Technical Report on Efficient Agent Harnesses"**. *Jiang et al.* arXiv 2026. [[论文](https://arxiv.org/abs/2610.32813)] — 利用带守卫条件的可执行决策图，在工具调用之间复用已确定的决策，减少重复模型调用。
 
 ---
 
@@ -648,7 +656,7 @@ README 沿用论文的论证顺序，而不是把项目堆成一份与综述脱�
 
 Meta-Harness通过候选harness代码、任务评测、执行轨迹与累积历史反馈后续提议。图示为harness层优化，不代表模型权重更新或无约束递归改进，也不作数值性能断言。
 
-- <u>AutoRef</u>†: **"AutoRef: Harness Optimization for Agentic Multi-Reference Image Generation"**. *Oshima et al.* ICLR 2027. [[论文](https://arxiv.org/abs/2609.35530)] [[代码](https://github.com/KuOnoda/AutoRef)]
+- <u>AutoRef</u>†: **"AutoRef: Harness Optimization for Agentic Multi-Reference Image Generation"**. *Oshima et al.* ICLR 2027（录用信息来自作者项目仓库，所列论文链接为arXiv版本）. [[论文](https://arxiv.org/abs/2609.35530)] [[代码](https://github.com/KuOnoda/AutoRef)]
 - <u>Harness Engineering for Language Agents</u>†: **"Harness Engineering for Language Agents: The Harness Layer as Control, Agency, and Runtime"**. *He et al.* Preprints 2026. [[论文](https://doi.org/10.20944/preprints202603.1756.v2)]
 - <u>DeepAgent</u>†: **"Deepagent: A general reasoning agent with scalable toolsets"**. *Li et al.* arXiv 2025. [[论文](https://arxiv.org/abs/2510.21618)]
 - <u>Natural-Language Harnesses</u>†: **"Natural-Language Agent Harnesses"**. *Pan et al.* arXiv 2026. [[论文](https://arxiv.org/abs/2603.25723)]
@@ -659,6 +667,11 @@ Meta-Harness通过候选harness代码、任务评测、执行轨迹与累积历�
 - <u>Scaling the Harness</u>†: **"From Model Scaling to System Scaling: Scaling the Harness in Agentic AI"**. *Gu.* arXiv 2026. [[论文](https://arxiv.org/abs/2605.26112)] [[代码](https://github.com/SAIL-Research-Lab/cheetahclaws)]
 - <u>HarnessX</u>†: **"HarnessX: A Composable, Adaptive, and Evolvable Agent Harness Foundry"**. *Chen et al.* arXiv 2026. [[论文](https://arxiv.org/abs/2606.14249)]
 - <u>DataFlow-Harness</u>†: **"DataFlow-Harness: A Grounded Code-Agent Platform for Constructing Editable LLM Data Pipelines"**. *He et al.* arXiv 2026. [[论文](https://arxiv.org/abs/2607.16617)] [[代码](https://github.com/OpenDCAI/DataFlow-WebUI)]
+- <u>Harness Engineering Anatomy</u>†: **"Harness Engineering: Anatomy, Architecture, and Evolution of Coding Agents -- A Source-Code Study of Eleven Systems"**. *Barbaste et al.* arXiv 2026. [[论文](https://arxiv.org/abs/2609.00006)] — 比较十一个编程harness与一个元harness的源代码，梳理常见子系统、设计模式和架构演变。
+- <u>Self-Evolving Agent Harness</u>†: **"Self-Evolving Agent Harness"**. *Wei et al.* arXiv 2026. [[论文](https://arxiv.org/abs/2610.18813)] [[代码](https://github.com/zgcagi/Harness-RSI)] — 对持久化harness修改建模，区分修改提议与接纳机制，并在明确假设下分析泛化与能力保留的界限。
+- <u>Harness²</u>†: **"Harness^2: Recursive Agent Harnessing for an Open World"**. *Xu et al.* arXiv 2026. [[论文](https://arxiv.org/abs/2610.14224)] [[代码](https://github.com/google-research/harness2)] — 通过对比式探测在缺乏标准答案验证器时修改当前任务的harness，并将经验用于后续任务。
+- <u>Object-Oriented Harness</u>†: **"Object-Oriented Harness: Evolving Agent Harnesses through Object-Oriented Design"**. *Li et al.* arXiv 2026. [[论文](https://arxiv.org/abs/2610.28380)] — 通过面向对象继承机制演化专用的可执行harness类，并在推理时根据任务选择运行配置。
+- <u>Harness Scaling</u>†: **"Harness Scaling for Generalizable Agentic Reinforcement Learning"**. *Bai et al.* arXiv 2026. [[论文](https://arxiv.org/abs/2610.29458)] — 在结构化变化的白盒harness中训练智能体强化学习策略，研究其向未见配置和外部黑盒harness的迁移。
 
 ### 相关综述
 
