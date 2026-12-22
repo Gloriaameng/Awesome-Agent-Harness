@@ -342,6 +342,8 @@ README 沿用论文的论证顺序，而不是把项目堆成一份与综述脱�
 - **[Forgetless](https://github.com/pzzaworks/forgetless)** — 提供Rust库和HTTP服务，对输入分块、去重并排序，按目标token预算选择上下文。 [分块实现](https://github.com/pzzaworks/forgetless/blob/7dec88c24731269cb767c7faab483232377d2803/src/processing/chunking/chunker.rs#L53-L78)
 - **[computer-use-mini](https://github.com/joenayer/computer-use-mini)** — 通过本地MCP服务和Chrome扩展为智能体提供浏览器及桌面操作接口，可沿用浏览器已有的登录状态。
 
+- **[ClickHouse Loom](https://github.com/ClickHouse/loom)**：开源（Apache-2.0）自托管编程智能体上下文层，基于 ClickHouse 统一提供共享记忆、代码索引、文档检索与运行历史，并在代码变更时自动标记过时记忆。
+
 #### 评测基础设施
 
 - **[HAL](https://arxiv.org/abs/2510.11977)** — 统一智能体执行、评测与排行榜的基础设施。
