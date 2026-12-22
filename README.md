@@ -342,6 +342,8 @@ These projects are evaluated for their focused capability or research pattern ra
 - **[Forgetless](https://github.com/pzzaworks/forgetless)** — A Rust library and HTTP service that chunks, deduplicates and ranks inputs to select context for a target token budget. [Chunking](https://github.com/pzzaworks/forgetless/blob/7dec88c24731269cb767c7faab483232377d2803/src/processing/chunking/chunker.rs#L53-L78)
 - **[computer-use-mini](https://github.com/joenayer/computer-use-mini)** — Exposes browser and desktop actions to agents through a local MCP server and a Chrome extension that can use an existing signed-in session.
 
+- **[ClickHouse Loom](https://github.com/ClickHouse/loom)**: Open-source (Apache-2.0) self-hosted context plane for coding agents combining shared memory, an indexed codebase, document search, and run history on ClickHouse, with symbol-linked staleness detection when code changes.
+
 #### Evaluation infrastructure
 
 - **[HAL](https://arxiv.org/abs/2510.11977)** — Unified agent execution, evaluation, and leaderboard infrastructure.
