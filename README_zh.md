@@ -341,6 +341,7 @@ README 沿用论文的论证顺序，而不是把项目堆成一份与综述脱�
 - **[agent-human-trainer](https://github.com/khoap1220-hue/agent-human-trainer)** — 由宿主或 CLI 显式调用的离线检查工具（不自动安装 Git 钩子）：提供 14 类规则规范矛盾检查（`SPEC_CLASS_01..14`）、检测删测或清空相邻函数并返回判定结果的 Python AST 守卫，以及 DPO/SFT JSONL 导出器（不宣称训练增益）。AST 仅支持 Python；规范检查为正则/规则启发式，非通用语义验证；无 LLM、网络或第三方依赖。[检测实现](https://github.com/khoap1220-hue/agent-human-trainer/blob/15bed86764bfacbcb8140c847be3a6981937801e/agent_human_trainer/evaluator.py)、[导出器](https://github.com/khoap1220-hue/agent-human-trainer/blob/15bed86764bfacbcb8140c847be3a6981937801e/agent_human_trainer/dataset_exporter.py)与[单元测试](https://github.com/khoap1220-hue/agent-human-trainer/blob/15bed86764bfacbcb8140c847be3a6981937801e/tests/test_agent_human_trainer.py)（访问于 2026-12-09）。
 - **[Forgetless](https://github.com/pzzaworks/forgetless)** — 提供Rust库和HTTP服务，对输入分块、去重并排序，按目标token预算选择上下文。 [分块实现](https://github.com/pzzaworks/forgetless/blob/7dec88c24731269cb767c7faab483232377d2803/src/processing/chunking/chunker.rs#L53-L78)
 - **[computer-use-mini](https://github.com/joenayer/computer-use-mini)** — 通过本地MCP服务和Chrome扩展为智能体提供浏览器及桌面操作接口，可沿用浏览器已有的登录状态。
+- **[Mirabase](https://github.com/mirabase/mirabase)** — 通过MCP、REST与SDK为宿主提供多个智能体共用的版本化文件、可检索知识与长期记忆；一次调用即可在token预算内编译带引用的上下文包，打包前逐项检查访问权限与版本。[v0.11.8 上下文编译器](https://github.com/mirabase/mirabase/blob/f2db3eaca1052d2c8b6b638671bb726d7eae2320/docs/architecture.md#the-context-compiler)（访问日期：2026-12-22）。
 
 - **[ClickHouse Loom](https://github.com/ClickHouse/loom)**：开源（Apache-2.0）自托管编程智能体上下文层，基于 ClickHouse 统一提供共享记忆、代码索引、文档检索与运行历史，并在代码变更时自动标记过时记忆。
 
