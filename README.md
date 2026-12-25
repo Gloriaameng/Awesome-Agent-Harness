@@ -352,6 +352,7 @@ These projects are evaluated for their focused capability or research pattern ra
 - **[BrowserGym](https://github.com/ServiceNow/BrowserGym)** — A common environment and evaluation layer for web-agent research.
 - **[lm-evaluation-harness](https://github.com/EleutherAI/lm-evaluation-harness)** — A widely used evaluation runner for language models; included as the lineage and naming reference for modern agent harness evaluation.
 - **[Decision Model Leaderboard](https://github.com/huytieu/decision-model-leaderboard)** — Compares models for individual decisions such as tool routing and approval gating, with an MCP interface for looking up candidates.
+- **[Agent Duel](https://github.com/bottomless/agent-duel)** — A desktop app that keeps the harness fixed and changes only the model. Two hidden models work on the same task in the user's own repository, with the same prompt and tools in a fork of OpenCode and a separate Git worktree each, and their names stay hidden until the user votes. Votes feed a public [leaderboard](https://agentduel.com/leaderboard). [Model setup](https://github.com/bottomless/agent-duel/blob/5d899c75dbd0b1b316eff73f8ac0487fe86edadd/arena-backend/packages/opencode/src/arena/engine-runtime/models.ts#L63) · [Methodology](https://agentduel.com/leaderboard/methodology) (v0.4.0-beta.34, pinned at 5d899c7, accessed 2026-12-25)
 
 ---
 
