@@ -343,6 +343,7 @@ These projects are evaluated for their focused capability or research pattern ra
 - **[computer-use-mini](https://github.com/joenayer/computer-use-mini)** — Exposes browser and desktop actions to agents through a local MCP server and a Chrome extension that can use an existing signed-in session.
 
 - **[ClickHouse Loom](https://github.com/ClickHouse/loom)**: Open-source (Apache-2.0) self-hosted context plane for coding agents combining shared memory, an indexed codebase, document search, and run history on ClickHouse, with symbol-linked staleness detection when code changes.
+- **[Memory Cloud](https://github.com/DomiAi2026/memory-cloud)** — Shared cloud memory for coding Agents such as Claude Code, Codex, and Cursor, connected through MCP, so a decision or lesson saved in one Agent can be recalled in another. The client thin layer, CLI, stdio MCP server, and Agent integrations are Apache-2.0; the hosted cloud memory service is closed source.
 
 #### Evaluation infrastructure
 

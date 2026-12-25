@@ -343,6 +343,7 @@ README 沿用论文的论证顺序，而不是把项目堆成一份与综述脱�
 - **[computer-use-mini](https://github.com/joenayer/computer-use-mini)** — 通过本地MCP服务和Chrome扩展为智能体提供浏览器及桌面操作接口，可沿用浏览器已有的登录状态。
 
 - **[ClickHouse Loom](https://github.com/ClickHouse/loom)**：开源（Apache-2.0）自托管编程智能体上下文层，基于 ClickHouse 统一提供共享记忆、代码索引、文档检索与运行历史，并在代码变更时自动标记过时记忆。
+- **[Memory Cloud](https://github.com/DomiAi2026/memory-cloud)** — 面向 Claude Code、Codex、Cursor 等编程 Agent 的共享云端记忆，通过 MCP 接入，在一个 Agent 里保存的决定或经验可以在另一个 Agent 里召回。客户端薄层、CLI、stdio MCP 服务和 Agent 接入以 Apache-2.0 公开；托管的云端记忆服务闭源。
 
 #### 评测基础设施
 
