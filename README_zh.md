@@ -357,6 +357,7 @@ README 沿用论文的论证顺序，而不是把项目堆成一份与综述脱�
 - **[BrowserGym](https://github.com/ServiceNow/BrowserGym)** — 面向 Web 智能体研究的通用环境与评测层。
 - **[lm-evaluation-harness](https://github.com/EleutherAI/lm-evaluation-harness)** — 广泛使用的语言模型评测运行器，也是现代智能体 harness 评测在历史与命名上的参照。
 - **[Decision Model Leaderboard](https://github.com/huytieu/decision-model-leaderboard)** — 比较模型在工具路由、审批判断等单步决策任务上的表现，支持通过MCP查询候选模型。
+- **[Agent Duel](https://github.com/bottomless/agent-duel)** — 固定 harness、只更换模型的桌面应用。两个匿名模型在用户自己的代码仓库中完成同一任务，使用 OpenCode 分支中相同的提示词与工具，并各自在独立的 Git worktree 中工作；用户投票之前不显示模型名称。投票结果汇入公开的[排行榜](https://agentduel.com/leaderboard)。[模型配置](https://github.com/bottomless/agent-duel/blob/5d899c75dbd0b1b316eff73f8ac0487fe86edadd/arena-backend/packages/opencode/src/arena/engine-runtime/models.ts#L63) · [统计方法](https://agentduel.com/leaderboard/methodology)（v0.4.0-beta.34，固定于 5d899c7，访问于 2026-12-25）
 
 ---
 
