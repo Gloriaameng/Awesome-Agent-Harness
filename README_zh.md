@@ -423,6 +423,7 @@ README 沿用论文的论证顺序，而不是把项目堆成一份与综述脱�
 - **[LEEVAR Battery](https://github.com/forevercrab321-svg/leevar-battery)** — 用本地或托管的评审模型为智能体交互记录评分，证据不足的测试项不计入总分。 [命令行指南](https://github.com/forevercrab321-svg/leevar-battery/blob/2d1bb517f2993ea372821c2f45af6528d4f95ae2/README.md)
 - **[ARQUÍA-EVAL-001](https://github.com/argensite/arquia-eval-001)** — 对权限撤销与延迟返回的操作回执进行离线Python评测，包含刻意引入错误的负对照。[时序权限测试套件](https://github.com/argensite/arquia-eval-001/blob/main/TEMPORAL_AUTHORITY.md)（项目方维护的评测基础设施）
 - **[Terminal-Bench v4.1.0资源配置统计](https://sapien1.com/research/terminal-bench-resource-settings)** — Sapien1对该版本66项任务声明的CPU、内存、存储及加速器配置的统计分析，不涉及实际资源消耗测量。[方法](https://sapien1.com/research/terminal-bench-resource-settings/methods.md) · [Terminal-Bench源代码](https://github.com/harbor-framework/terminal-bench/commit/4070d6cef56a7d20cb5dc98d5e10ada88a6b9440) · [Harbor配置解析](https://github.com/harbor-framework/harbor/blob/ec6aeab7fe0eb51df52b4e72c524daf5ea9cc5f4/src/harbor/models/task/verifier_mode.py)
+- **[Michelin](https://github.com/krishansubudhi/michelin)** — 命令行工具，按 YAML 编写的用户旅程运行完整的智能体系统，由 LLM 评审根据记录的证据评分，并用预期必败的用例检验评审是否可靠。[角色与对照说明](https://github.com/krishansubudhi/michelin/blob/6155a3e8c3f4e1e66d980e413a8a429f3dd3d523/docs/concepts.md)
 
 ### 任务环境
 
