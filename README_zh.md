@@ -345,10 +345,10 @@ README 沿用论文的论证顺序，而不是把项目堆成一份与综述脱�
 - **[Mirabase](https://github.com/mirabase/mirabase)** — 通过MCP、REST与SDK为宿主提供多个智能体共用的版本化文件、可检索知识与长期记忆；一次调用即可在token预算内编译带引用的上下文包，打包前逐项检查访问权限与版本。[v0.11.8 上下文编译器](https://github.com/mirabase/mirabase/blob/f2db3eaca1052d2c8b6b638671bb726d7eae2320/docs/architecture.md#the-context-compiler)（访问日期：2026-12-22）。
 - **[Trodden](https://github.com/pzzaworks/trodden)** — 把编程智能体会话记录中的失败查找转化为给后续会话的路标：按主题归并未命中的查找，目标是出现该未命中的会话打开过、而其他会话没有打开的文件（至少两个会话，得分不低于 0.5）。需要已有的会话历史，在命名常规的项目中可报告的内容很少。[目标归因](https://github.com/pzzaworks/trodden/blob/a4d16692ecc5ff9a458a2d04fab5ffb94a6de2a4/crates/trodden/src/survey.rs#L78-L102)（v0.2.0，访问于 2026-12-23）。
 - **[Byheart](https://github.com/pzzaworks/byheart)** — 追溯智能体写下的每个包、导入名、方法和版本是否在此前的会话上下文中出现过，再对照已安装的包检查未出现过的部分，可作为报告或生命周期钩子运行。名称存在并不代表用法正确，没有类型声明的包会报告为未确认。[来源追溯](https://github.com/pzzaworks/byheart/blob/52210ff71019bf371c03b47f3538fb695239e305/crates/byheart/src/origin.rs#L145-L201) · [核验](https://github.com/pzzaworks/byheart/blob/52210ff71019bf371c03b47f3538fb695239e305/crates/byheart/src/verify.rs#L38-L83)（v0.2.0，访问于 2026-12-23）。
-- **[Unsaid](https://github.com/pzzaworks/unsaid)** — 在相互隔离的仓库副本中，用多个编程智能体多次运行同一个提示词，并比较常量、依赖、状态码和探测输出，以区分相互分歧的选择与共同的未言明假设。它只显示做出了哪些决定，不判断哪个正确，且每次尝试都需要一次完整运行。[比较逻辑](https://github.com/pzzaworks/unsaid/blob/4bb21b29239d76b3e90f405aa6a8dee198a26299/crates/unsaid/src/split.rs#L132-L181)（v0.2.0，访问于 2026-12-23）。
+- **[Unsaid](https://github.com/pzzaworks/unsaid)** — 在相互隔离的仓库副本中，用多个编程智能体多次运行同一个提示词，并比较常量、依赖、状态码和探测输出，以区分相互分歧的选择与共同的未言明假设。它只显示做出了哪些决定，不判断哪个正确，且每次尝试都需要一次完整运行；仓库副本不构成安全沙箱。[比较逻辑](https://github.com/pzzaworks/unsaid/blob/4bb21b29239d76b3e90f405aa6a8dee198a26299/crates/unsaid/src/split.rs#L132-L181)（v0.2.0，访问于 2026-12-23）。
 
 - **[ClickHouse Loom](https://github.com/ClickHouse/loom)**：开源（Apache-2.0）自托管编程智能体上下文层，基于 ClickHouse 统一提供共享记忆、代码索引、文档检索与运行历史，并在代码变更时自动标记过时记忆。
-- **[Memory Cloud](https://github.com/DomiAi2026/memory-cloud)** — 面向 Claude Code、Codex、Cursor 等编程 Agent 的共享云端记忆，通过 MCP 接入，在一个 Agent 里保存的决定或经验可以在另一个 Agent 里召回。客户端薄层、CLI、stdio MCP 服务和 Agent 接入以 Apache-2.0 公开；托管的云端记忆服务闭源。
+- **[Memory Cloud](https://github.com/DomiAi2026/memory-cloud)** — 面向 Claude Code、Codex、Cursor 等编程 Agent 的共享云端记忆，通过 MCP 接入，在一个 Agent 里保存的决定或经验可以在另一个 Agent 里召回。客户端薄层、CLI、stdio MCP 服务和 Agent 接入以 Apache-2.0 公开；托管的云端记忆服务闭源。 托管服务未采用端到端加密。[安全说明](https://github.com/DomiAi2026/memory-cloud/blob/v0.18.0/docs/SECURITY_WHITEPAPER.md)
 
 #### 评测基础设施
 
@@ -358,7 +358,7 @@ README 沿用论文的论证顺序，而不是把项目堆成一份与综述脱�
 - **[BrowserGym](https://github.com/ServiceNow/BrowserGym)** — 面向 Web 智能体研究的通用环境与评测层。
 - **[lm-evaluation-harness](https://github.com/EleutherAI/lm-evaluation-harness)** — 广泛使用的语言模型评测运行器，也是现代智能体 harness 评测在历史与命名上的参照。
 - **[Decision Model Leaderboard](https://github.com/huytieu/decision-model-leaderboard)** — 比较模型在工具路由、审批判断等单步决策任务上的表现，支持通过MCP查询候选模型。
-- **[Agent Duel](https://github.com/bottomless/agent-duel)** — 固定 harness、只更换模型的桌面应用。两个匿名模型在用户自己的代码仓库中完成同一任务，使用 OpenCode 分支中相同的提示词与工具，并各自在独立的 Git worktree 中工作；用户投票之前不显示模型名称。投票结果汇入公开的[排行榜](https://agentduel.com/leaderboard)。[模型配置](https://github.com/bottomless/agent-duel/blob/5d899c75dbd0b1b316eff73f8ac0487fe86edadd/arena-backend/packages/opencode/src/arena/engine-runtime/models.ts#L63) · [统计方法](https://agentduel.com/leaderboard/methodology)（v0.4.0-beta.34，固定于 5d899c7，访问于 2026-12-25）
+- **[Agent Duel](https://github.com/bottomless/agent-duel)** — 在相同harness配置下进行匿名模型两两对比的桌面应用。两个匿名模型在用户自己的代码仓库中完成同一任务，使用 OpenCode 分支中相同的提示词与工具，并各自在独立的 Git worktree 中工作；用户投票之前不显示模型名称。用户偏好投票汇入公开的[排行榜](https://agentduel.com/leaderboard)。[模型配置](https://github.com/bottomless/agent-duel/blob/5d899c75dbd0b1b316eff73f8ac0487fe86edadd/arena-backend/packages/opencode/src/arena/engine-runtime/models.ts#L63) · [统计方法](https://agentduel.com/leaderboard/methodology)（v0.4.0-beta.34，固定于 5d899c7，访问于 2026-12-25） 官方版本通过托管服务调用模型。
 
 ---
 
@@ -426,7 +426,7 @@ README 沿用论文的论证顺序，而不是把项目堆成一份与综述脱�
 - **[LEEVAR Battery](https://github.com/forevercrab321-svg/leevar-battery)** — 用本地或托管的评审模型为智能体交互记录评分，证据不足的测试项不计入总分。 [命令行指南](https://github.com/forevercrab321-svg/leevar-battery/blob/2d1bb517f2993ea372821c2f45af6528d4f95ae2/README.md)
 - **[ARQUÍA-EVAL-001](https://github.com/argensite/arquia-eval-001)** — 对权限撤销与延迟返回的操作回执进行离线Python评测，包含刻意引入错误的负对照。[时序权限测试套件](https://github.com/argensite/arquia-eval-001/blob/main/TEMPORAL_AUTHORITY.md)（项目方维护的评测基础设施）
 - **[Terminal-Bench v4.1.0资源配置统计](https://sapien1.com/research/terminal-bench-resource-settings)** — Sapien1对该版本66项任务声明的CPU、内存、存储及加速器配置的统计分析，不涉及实际资源消耗测量。[方法](https://sapien1.com/research/terminal-bench-resource-settings/methods.md) · [Terminal-Bench源代码](https://github.com/harbor-framework/terminal-bench/commit/4070d6cef56a7d20cb5dc98d5e10ada88a6b9440) · [Harbor配置解析](https://github.com/harbor-framework/harbor/blob/ec6aeab7fe0eb51df52b4e72c524daf5ea9cc5f4/src/harbor/models/task/verifier_mode.py)
-- **[Michelin](https://github.com/krishansubudhi/michelin)** — 命令行工具，按 YAML 编写的用户旅程运行完整的智能体系统，由 LLM 评审根据记录的证据评分，并用预期必败的用例检验评审是否可靠。[角色与对照说明](https://github.com/krishansubudhi/michelin/blob/6155a3e8c3f4e1e66d980e413a8a429f3dd3d523/docs/concepts.md)
+- **[Michelin](https://github.com/krishansubudhi/michelin)** — 命令行工具，按 YAML 编写的用户旅程运行完整的智能体系统，由 LLM 评审根据记录的证据评分，并用预期必败的用例检验评审是否可靠。[角色与对照说明](https://github.com/krishansubudhi/michelin/blob/6155a3e8c3f4e1e66d980e413a8a429f3dd3d523/docs/concepts.md) 各评测角色以跳过权限审批的方式运行，不可信被测对象需置于沙箱中。
 
 ### 任务环境
 
