@@ -347,6 +347,7 @@ These projects are evaluated for their focused capability or research pattern ra
 - **[Unsaid](https://github.com/pzzaworks/unsaid)** — Runs one prompt several times across coding agents in isolated repository copies and compares constants, dependencies, status codes and probe output to separate divergent choices from shared unstated assumptions. It shows which decisions were made, not which is right, and each attempt costs a full run. [Comparison](https://github.com/pzzaworks/unsaid/blob/4bb21b29239d76b3e90f405aa6a8dee198a26299/crates/unsaid/src/split.rs#L132-L181) (v0.2.0, accessed 2026-12-23).
 
 - **[ClickHouse Loom](https://github.com/ClickHouse/loom)**: Open-source (Apache-2.0) self-hosted context plane for coding agents combining shared memory, an indexed codebase, document search, and run history on ClickHouse, with symbol-linked staleness detection when code changes.
+- **[Memory Cloud](https://github.com/DomiAi2026/memory-cloud)** — Shared cloud memory for coding Agents such as Claude Code, Codex, and Cursor, connected through MCP, so a decision or lesson saved in one Agent can be recalled in another. The client thin layer, CLI, stdio MCP server, and Agent integrations are Apache-2.0; the hosted cloud memory service is closed source.
 
 #### Evaluation infrastructure
 
