@@ -280,6 +280,7 @@ README 沿用论文的论证顺序，而不是把项目堆成一份与综述脱�
 - **[Nova Personal Agent](https://github.com/deepnovacore/NovaPersonalAgent)** — 个人智能体运行时，具备持久化任务、执行器委派、基于证据的完成校验和显式的用户接管。[任务](https://github.com/deepnovacore/NovaPersonalAgent/blob/944644c790a96902ad20b15a622b82a4e9e0faa9/docs/zh-CN/tasks.md) · [安全](https://github.com/deepnovacore/NovaPersonalAgent/blob/944644c790a96902ad20b15a622b82a4e9e0faa9/docs/zh-CN/security.md)（固定于 944644c，访问于 2026-12-03）
 - **[Qwen Book](https://www.alibabacloud.com/blog/603599)** — 早期采用“操作系统即 harness”思路的办公设备，将模型、操作系统、应用、云端服务、上下文、记忆、执行与治理组合在一起；目前组件级公开证据仍然有限。
 - **[Orkas](https://github.com/Orkas-AI/Orkas)** — 本地优先的桌面多智能体工作区，由Commander协调专用智能体与外部CLI智能体，支持持久化项目上下文和分域记忆；使用远程模型时仍可能向服务方发送任务输入。
+- **[OmegaStar](https://github.com/itsfutsy/OmegaStar)** — 桌面应用，不懂智能体原理也能搭建智能体：用户描述想招什么样的员工，招来的每一位都作为长期存在的 AI 员工，通过用户已安装的 Claude Code（首次设置必需）或 Codex 运行；组织架构图上也会列出用户的真实同事。对话中的纠正会沉淀为 Agent Skills，每次修改都可撤销，被拦截的操作等待用户批准。员工以用户的登录身份运行，没有沙箱隔离。[证据](https://github.com/itsfutsy/OmegaStar/blob/cca97a7ee778063955fd3f791544353823fa386f/README.md#L50-L76) · [无沙箱说明](https://github.com/itsfutsy/OmegaStar/blob/cca97a7ee778063955fd3f791544353823fa386f/README.md#L150-L156)（固定于 cca97a7，v0.7.0，访问于 2026-12-26）
 
 #### 扩展目录
 
