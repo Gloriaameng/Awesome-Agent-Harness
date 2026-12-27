@@ -349,6 +349,7 @@ These projects are evaluated for their focused capability or research pattern ra
 
 - **[ClickHouse Loom](https://github.com/ClickHouse/loom)**: Open-source (Apache-2.0) self-hosted context plane for coding agents combining shared memory, an indexed codebase, document search, and run history on ClickHouse, with symbol-linked staleness detection when code changes.
 - **[Memory Cloud](https://github.com/DomiAi2026/memory-cloud)** — Shared cloud memory for coding Agents such as Claude Code, Codex, and Cursor, connected through MCP, so a decision or lesson saved in one Agent can be recalled in another. The client thin layer, CLI, stdio MCP server, and Agent integrations are Apache-2.0; the hosted cloud memory service is closed source. The hosted service is not end-to-end encrypted. [Security disclosure](https://github.com/DomiAi2026/memory-cloud/blob/v0.18.0/docs/SECURITY_WHITEPAPER.md)
+- **[Plex AI](https://github.com/pnetcloud/plex-ai)** — A coding-agent orchestration module that renders specialist roles and model profiles for native clients and validates assignment and response contracts; runtime permissions remain host-dependent. [Architecture](https://github.com/pnetcloud/plex-ai/blob/v0.27.3/docs/architecture.md)
 
 #### Evaluation infrastructure
 
