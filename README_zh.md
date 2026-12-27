@@ -349,6 +349,7 @@ README 沿用论文的论证顺序，而不是把项目堆成一份与综述脱�
 
 - **[ClickHouse Loom](https://github.com/ClickHouse/loom)**：开源（Apache-2.0）自托管编程智能体上下文层，基于 ClickHouse 统一提供共享记忆、代码索引、文档检索与运行历史，并在代码变更时自动标记过时记忆。
 - **[Memory Cloud](https://github.com/DomiAi2026/memory-cloud)** — 面向 Claude Code、Codex、Cursor 等编程 Agent 的共享云端记忆，通过 MCP 接入，在一个 Agent 里保存的决定或经验可以在另一个 Agent 里召回。客户端薄层、CLI、stdio MCP 服务和 Agent 接入以 Apache-2.0 公开；托管的云端记忆服务闭源。 托管服务未采用端到端加密。[安全说明](https://github.com/DomiAi2026/memory-cloud/blob/v0.18.0/docs/SECURITY_WHITEPAPER.md)
+- **[Plex AI](https://github.com/pnetcloud/plex-ai)** — 面向编程智能体的编排模块，为原生客户端生成专业角色与模型配置，并校验任务分派及返回契约；运行时权限仍取决于宿主。[架构说明](https://github.com/pnetcloud/plex-ai/blob/v0.27.3/docs/architecture.md)
 
 #### 评测基础设施
 
