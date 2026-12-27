@@ -255,6 +255,7 @@ README 沿用论文的论证顺序，而不是把项目堆成一份与综述脱�
 - **[COG Second Brain](https://github.com/huytieu/COG-second-brain)** — 将由Git管理的Obsidian笔记库用作编程智能体的长期记忆，可选用只读智能体复核任务结果。 [复核流程](https://github.com/huytieu/COG-second-brain/blob/e4ad25dd4dafae9aa42a10e4279b16482b00ca69/.claude/skills/closed-loop/SKILL.md)
 - **[Superagent](https://github.com/pungme/superagent-desktop)** — 基于MIT许可的桌面应用（macOS；Windows版处于测试阶段），构建在现有编程智能体（Claude Code、Codex、Antigravity CLI）之上：由一个Conductor对话把任务拆分给多个并行的智能体会话，每个会话使用独立的Git工作树和分支，把智能体的问题转给用户，并让智能体在内置浏览器中检查自己的结果。 [Conductor](https://github.com/pungme/superagent-desktop/blob/f1fb891fd9aa22e756eaa86849d084e4c86bbcb9/README.md#conductor-one-chat-runs-the-whole-project) · [工作树创建](https://github.com/pungme/superagent-desktop/blob/f1fb891fd9aa22e756eaa86849d084e4c86bbcb9/app/src/main/files.ts#L596-L605)（固定于f1fb891，访问于2026-12-22）
 - **[pi-n](https://github.com/zhexusun10/pi-n)** — 在Compile模式下，每个Pi编程智能体收到可独立理解的任务说明，直接从Git工作区读取上游代码改动。启用有次数上限的评审反馈后，各智能体可在原会话中复查更新后的文件，无需互传对话记录。 [任务输入](https://github.com/zhexusun10/pi-n/blob/46c20f5ad48bfeafcad827f71230f8bdedf26ddd/docs/user-guide.md#L178-L186) · [反馈与返工](https://github.com/zhexusun10/pi-n/blob/46c20f5ad48bfeafcad827f71230f8bdedf26ddd/docs/user-guide.md#L268-L272)
+- **[Ouroboros](https://github.com/razzant/ouroboros)** — 具有持久记忆的智能体，可通过经过评审的提交修改自身工具和运行时，持续演化的在线实例与用于评测的冻结版本相互独立。[技术报告](https://arxiv.org/abs/2608.08311) · [评审与提交协议](https://github.com/razzant/ouroboros/blob/v7.14.8/docs/development/05-review-and-commit-protocol.md#L13-L22)（v7.14.8，访问日期：2026-12-27）
 
 #### 办公与个人智能体 Harness
 
