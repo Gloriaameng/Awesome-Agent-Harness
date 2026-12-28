@@ -350,6 +350,7 @@ README 沿用论文的论证顺序，而不是把项目堆成一份与综述脱�
 - **[ClickHouse Loom](https://github.com/ClickHouse/loom)**：开源（Apache-2.0）自托管编程智能体上下文层，基于 ClickHouse 统一提供共享记忆、代码索引、文档检索与运行历史，并在代码变更时自动标记过时记忆。
 - **[Memory Cloud](https://github.com/DomiAi2026/memory-cloud)** — 面向 Claude Code、Codex、Cursor 等编程 Agent 的共享云端记忆，通过 MCP 接入，在一个 Agent 里保存的决定或经验可以在另一个 Agent 里召回。客户端薄层、CLI、stdio MCP 服务和 Agent 接入以 Apache-2.0 公开；托管的云端记忆服务闭源。 托管服务未采用端到端加密。[安全说明](https://github.com/DomiAi2026/memory-cloud/blob/v0.18.0/docs/SECURITY_WHITEPAPER.md)
 - **[Plex AI](https://github.com/pnetcloud/plex-ai)** — 面向编程智能体的编排模块，为原生客户端生成专业角色与模型配置，并校验任务分派及返回契约；运行时权限仍取决于宿主。[架构说明](https://github.com/pnetcloud/plex-ai/blob/v0.27.3/docs/architecture.md)
+- **[PaceHelm](https://github.com/vincent-lxc/pacehelm)** — Apache-2.0 开源 TypeScript 控制平面（`@pacehelm/core`，0.x 早期阶段），包裹在有状态多轮智能体宿主的每轮调用之外运行：会话内固定主模型与系统稳定前缀以保护 Prompt KV-Cache，同时按任务难度调节推理强度；宽泛构建任务先经只读规划门禁，多步改盘隔离至临时 Worker 并进行确定性 diff/语法校验与有上限级联交接；内置离线共享额度回放与本地环回 AG-UI 对比桥接 CLI；运行时工具与文件系统沙箱仍由宿主执行，仓库自带的评估与回放夹具均为合成数据，不作线上实测省费宣称。[生命周期引擎](https://github.com/vincent-lxc/pacehelm/blob/000952b80986fc112d4643ab707a9632d9b19120/packages/core/lifecycle-engine.ts) · [双轴算力策略](https://github.com/vincent-lxc/pacehelm/blob/000952b80986fc112d4643ab707a9632d9b19120/packages/shared/policy-eval.ts) · [验证引擎](https://github.com/vincent-lxc/pacehelm/blob/000952b80986fc112d4643ab707a9632d9b19120/packages/core/verification-engine.ts)（v0.4.0，固定于 000952b，访问于 2026-12-28）
 
 #### 评测基础设施
 
