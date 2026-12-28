@@ -350,6 +350,7 @@ README 沿用论文的论证顺序，而不是把项目堆成一份与综述脱�
 - **[ClickHouse Loom](https://github.com/ClickHouse/loom)**：开源（Apache-2.0）自托管编程智能体上下文层，基于 ClickHouse 统一提供共享记忆、代码索引、文档检索与运行历史，并在代码变更时自动标记过时记忆。
 - **[Memory Cloud](https://github.com/DomiAi2026/memory-cloud)** — 面向 Claude Code、Codex、Cursor 等编程 Agent 的共享云端记忆，通过 MCP 接入，在一个 Agent 里保存的决定或经验可以在另一个 Agent 里召回。客户端薄层、CLI、stdio MCP 服务和 Agent 接入以 Apache-2.0 公开；托管的云端记忆服务闭源。 托管服务未采用端到端加密。[安全说明](https://github.com/DomiAi2026/memory-cloud/blob/v0.18.0/docs/SECURITY_WHITEPAPER.md)
 - **[Plex AI](https://github.com/pnetcloud/plex-ai)** — 面向编程智能体的编排模块，为原生客户端生成专业角色与模型配置，并校验任务分派及返回契约；运行时权限仍取决于宿主。[架构说明](https://github.com/pnetcloud/plex-ai/blob/v0.27.3/docs/architecture.md)
+- **[LumioAgentSpec](https://github.com/LumioGames/LumioAgentSpec)** — 采用 MIT 协议的跨宿主规范与治理模块，将硬红线规则、只追加 ADR、波次计划与任务卡落盘至 `.spec/`，配套只读 `reviewer` 子智能体、Claude Code `SessionStart`/`PreToolUse` 钩子（`inject-rules` 与 `guard-commit`/`spec-lint`）及确定性 `closeout-gate` 差异定级（零运行时依赖）。钩子自动拦截依赖宿主钩子机制；`closeout-gate` 基于路径与 diff 启发式定级，非通用语义验证。[closeout-gate](https://github.com/LumioGames/LumioAgentSpec/blob/bf463003fd5b566c358d027dfc45c7ccd7b45463/plugin/tools/closeout-gate.mjs)、[spec-lint](https://github.com/LumioGames/LumioAgentSpec/blob/bf463003fd5b566c358d027dfc45c7ccd7b45463/plugin/tools/spec-lint.mjs)与[hooks](https://github.com/LumioGames/LumioAgentSpec/blob/bf463003fd5b566c358d027dfc45c7ccd7b45463/plugin/hooks/hooks.json)（v1.1.1，访问日期：2026-12-27）。
 
 #### 评测基础设施
 
