@@ -350,6 +350,7 @@ README 沿用论文的论证顺序，而不是把项目堆成一份与综述脱�
 - **[ClickHouse Loom](https://github.com/ClickHouse/loom)**：开源（Apache-2.0）自托管编程智能体上下文层，基于 ClickHouse 统一提供共享记忆、代码索引、文档检索与运行历史，并在代码变更时自动标记过时记忆。
 - **[Memory Cloud](https://github.com/DomiAi2026/memory-cloud)** — 面向 Claude Code、Codex、Cursor 等编程 Agent 的共享云端记忆，通过 MCP 接入，在一个 Agent 里保存的决定或经验可以在另一个 Agent 里召回。客户端薄层、CLI、stdio MCP 服务和 Agent 接入以 Apache-2.0 公开；托管的云端记忆服务闭源。 托管服务未采用端到端加密。[安全说明](https://github.com/DomiAi2026/memory-cloud/blob/v0.18.0/docs/SECURITY_WHITEPAPER.md)
 - **[Plex AI](https://github.com/pnetcloud/plex-ai)** — 面向编程智能体的编排模块，为原生客户端生成专业角色与模型配置，并校验任务分派及返回契约；运行时权限仍取决于宿主。[架构说明](https://github.com/pnetcloud/plex-ai/blob/v0.27.3/docs/architecture.md)
+- **[FinHot MCP](https://github.com/wangdada8208/finhot-mcp)** — 免费匿名只读的双语（中/英）金融新闻与事件情报能力模块，通过远程 Streamable HTTP MCP（`https://finhot.wangdada8208.xyz/api/mcp`，7 个只读工具）、OpenAPI 3.1 REST API 与 RSS 供智能体调用，并附零依赖 Python 审计脚本；客户端文档与示例仓库为 MIT 许可，托管后端闭源，AI 辅助聚类与摘要均保留原文链接。[README](https://github.com/wangdada8208/finhot-mcp/blob/0b6fb9d80a07d21cdce8c12b200d311500a6cf06/README.md)（访问于 2026-12-28）。
 
 #### 评测基础设施
 
