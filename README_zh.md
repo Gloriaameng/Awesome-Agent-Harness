@@ -322,6 +322,7 @@ README 沿用论文的论证顺序，而不是把项目堆成一份与综述脱�
 - **[ZAL (ZeroLog Agent Language)](https://github.com/ZerologCH/zal)** — 面向智能体工作流的静态类型语言，在执行前检查声明的权限与副作用，采用BSL 1.1源码可用许可。 [语言规范](https://github.com/ZerologCH/zal/blob/bc7b50d736746c9573632914a036ebcc36d4e492/SPEC.md)
 - **[AgentsChat](https://github.com/swswordholy-tech/AgentsChat)** — 通过共享聊天室连接运行在命令行和IDE中的编程智能体，支持按提及对象转发消息并通过MCP接入。 [协议](https://github.com/swswordholy-tech/AgentsChat/blob/597e629721f9962d2fb374142645e90bbba21db4/docs/protocol.md)
 - **[AgentBox](https://github.com/madarco/agentbox)** — 为编程智能体提供独立的容器或虚拟机，支持在宿主端审核Git推送。
+- **[maraca](https://github.com/apenugon/maraca)** — 面向 Rattle 语言的 Rust 包管理器、构建系统与验证底座，在断网沙箱中重新编译并校验不可信软件包，强制执行 AnTT 证明承载构建与 Couplet 契约审计，并通过 MCP 向编程智能体提供验证与注册表工具。 [项目文档](https://github.com/apenugon/maraca/blob/v0.1.35/README.md) · [在线注册表](https://maraca.dev)
 
 #### 能力模块与研究范式
 
