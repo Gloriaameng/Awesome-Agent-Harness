@@ -537,6 +537,7 @@ README 沿用论文的论证顺序，而不是把项目堆成一份与综述脱�
 - <u>AgentSWE</u>†: **"AgentSWE: Can Coding Agents Build the Agent You Actually Want?"**. *Wang et al.* arXiv 2026. [[论文](https://arxiv.org/abs/2610.13361)]
 - <u>EC2-Bench</u>†: **"Empowering Edge Agents: A Systematic Analysis of Edge-Cloud Collaboration in LLM Agent Execution"**. *Huang et al.* arXiv 2026. [[论文](https://arxiv.org/abs/2610.17816)] [[代码](https://github.com/OpenBMB/EC2-Bench)] [[项目](https://passionate11.github.io/ec2-bench-project-page/)]
 - <u>SciΠvot</u>†: **"SciΠvot: Benchmarking Principal-Investigator Judgment at Pivotal Moments of Scientific AutoResearch Agents"**. *Sun et al.* arXiv 2026. [[论文](https://arxiv.org/abs/2610.21082)] [[代码](https://github.com/AutoResearch-Factory/SciPIvot)] [[项目](https://autoresearch-factory.github.io/SciPIvot/)] — 在冻结项目记录上比较原始与人工修正的研究计划，评测关键节点的科研判断；完整项目记录需在 Hugging Face 接受访问条款后获取。
+- <u>Long-Horizon Task Length</u>†: **"How Long Is Long-Horizon? What the Label Tells Us About Task Length for LLM Agents"**. *Chen and Mu.* arXiv 2026. [[论文](https://arxiv.org/abs/2612.43913)] — 审核 1,295 篇论文，区分任务自身所需的步数与智能体实际执行的步数，并提出便于比较评估结果的任务时域报告规范。
 
 #### 协议标准化
 
