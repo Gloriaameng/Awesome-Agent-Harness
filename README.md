@@ -655,6 +655,7 @@ Illustrative coordination patterns expose different identity, authority, state-c
 - <u>Strong-Weak Collaboration</u>: **"An Empirical Study on Strong-Weak Model Collaboration for Repo-level Code Generation"**. *Gandhi et al.* EMNLP 2025. [[Paper](https://aclanthology.org/2025.emnlp-main.1043/)] [[Code](https://github.com/shubhamrgandhi/codegen-strong-weak-collab)]
 - <u>AgentPProf</u>: **"AgentPProf: Semantic Profiler for AI Agents"**. *Zheng et al.* AgenticOS @ SOSP 2026. [[Paper](https://os-for-agent.github.io/papers/AgenticOS_SOSP_2026_paper_27.pdf)] [[Code](https://github.com/eunomia-bpf/agentsight)] Converts agent traces into pprof profiles to attribute resource use to tasks.
 - <u>HarnessMM</u>†: **"HarnessMinusMinus: A Technical Report on Efficient Agent Harnesses"**. *Jiang et al.* arXiv 2026. [[Paper](https://arxiv.org/abs/2610.32813)] — Uses guarded executable decision graphs to reuse settled tool decisions across transitions and reduce redundant model callbacks.
+- <u>LAM (Agent Harness Cost)</u>†: **"Harnessing LLMs as Agents: What Does It Cost?"**. *Zhao et al.* arXiv 2026. [[Paper](https://arxiv.org/abs/2610.02488)]
 
 ---
 
