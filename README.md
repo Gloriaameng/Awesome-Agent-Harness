@@ -418,6 +418,7 @@ Environment drift, task ambiguity and harness coupling can complicate attributio
 
 ### 6. Evaluation infrastructure
 
+- **[NeoMundi](https://github.com/neomundi-io/n8n-nodes-neomundi/blob/f6fb7e6b9d3621b271d114a2583435dce0dba342/examples/02_mission_passes.json)** — Project-authored n8n example that builds two mission manifests from fixed fixtures and compares corresponding steps, illustrated with a token-count change.
 - **[AgentCompass](https://arxiv.org/abs/2607.13705)** — Makes benchmark, harness, and environment explicit experimental units.
 - **[Harbor](https://github.com/harbor-framework/harbor)** — Runs interchangeable agents and models in containerized datasets with traces and parallel rollouts.
 - **[HAL](https://arxiv.org/abs/2510.11977)** — Supplies unified execution and leaderboard infrastructure for agent evaluation.
