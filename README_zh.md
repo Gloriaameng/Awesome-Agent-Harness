@@ -418,6 +418,7 @@ README 沿用论文的论证顺序，而不是把项目堆成一份与综述脱�
 
 ### 6. 评测基础设施
 
+- **[NeoMundi](https://github.com/neomundi-io/n8n-nodes-neomundi/blob/f6fb7e6b9d3621b271d114a2583435dce0dba342/examples/02_mission_passes.json)** — 项目方提供的n8n示例，从两组固定测试输入构建任务清单并比较对应步骤，以token数量变化为例。
 - **[AgentCompass](https://arxiv.org/abs/2607.13705)** — 将基准、harness 与环境明确为不同的实验单元。
 - **[Harbor](https://github.com/harbor-framework/harbor)** — 在容器化数据集中运行可替换的智能体与模型，并记录轨迹和并行试验。
 - **[HAL](https://arxiv.org/abs/2510.11977)** — 为智能体评测提供统一的执行与排行榜基础设施。
