@@ -538,6 +538,7 @@ The hardest harness problems appear where execution, context, state, permissions
 - <u>AgentSWE</u>†: **"AgentSWE: Can Coding Agents Build the Agent You Actually Want?"**. *Wang et al.* arXiv 2026. [[Paper](https://arxiv.org/abs/2610.13361)]
 - <u>EC2-Bench</u>†: **"Empowering Edge Agents: A Systematic Analysis of Edge-Cloud Collaboration in LLM Agent Execution"**. *Huang et al.* arXiv 2026. [[Paper](https://arxiv.org/abs/2610.17816)] [[Code](https://github.com/OpenBMB/EC2-Bench)] [[Project](https://passionate11.github.io/ec2-bench-project-page/)]
 - <u>SciΠvot</u>†: **"SciΠvot: Benchmarking Principal-Investigator Judgment at Pivotal Moments of Scientific AutoResearch Agents"**. *Sun et al.* arXiv 2026. [[Paper](https://arxiv.org/abs/2610.21082)] [[Code](https://github.com/AutoResearch-Factory/SciPIvot)] [[Project](https://autoresearch-factory.github.io/SciPIvot/)] — Evaluates scientific judgment by choosing between original and human-corrected research plans against frozen project records; full records require acceptance of the Hugging Face access terms.
+- <u>Long-Horizon Task Length</u>†: **"How Long Is Long-Horizon? What the Label Tells Us About Task Length for LLM Agents"**. *Chen and Mu.* arXiv 2026. [[Paper](https://arxiv.org/abs/2612.43913)] — Audits 1,295 papers to distinguish task-required length from observed execution effort and proposes a horizon statement for comparable evaluation reporting.
 
 #### Protocol Standardization
 
